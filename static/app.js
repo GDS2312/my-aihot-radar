@@ -271,24 +271,32 @@
     }
   }
 
+  function isLocalHost() {
+    const h = (window.location && window.location.hostname) || "";
+    return h === "127.0.0.1" || h === "localhost" || h === "[::1]";
+  }
+
   async function loadInitialSnapshot() {
-    // Try local API first; gracefully fall back to static ./data/snapshot.json
-    try {
-      const resp = await fetch("./api/snapshot", { cache: "no-store" });
-      if (resp.ok) {
-        const ct = resp.headers.get("content-type") || "";
-        if (ct.includes("application/json")) {
-          const data = await resp.json();
-          if (data && Array.isArray(data.items)) {
-            state.snapshot = data;
-            setRuntimeMode(data.runtime_mode === "local" ? "local" : "static");
-            renderAll();
-            return;
+    // Only probe local /api/snapshot when running on localhost/127.0.0.1
+    // so static GitHub Pages never triggers a noisy 404 console error.
+    if (isLocalHost()) {
+      try {
+        const resp = await fetch("./api/snapshot", { cache: "no-store" });
+        if (resp.ok) {
+          const ct = resp.headers.get("content-type") || "";
+          if (ct.includes("application/json")) {
+            const data = await resp.json();
+            if (data && Array.isArray(data.items)) {
+              state.snapshot = data;
+              setRuntimeMode(data.runtime_mode === "local" ? "local" : "static");
+              renderAll();
+              return;
+            }
           }
         }
+      } catch (_) {
+        // Fallback to static snapshot below
       }
-    } catch (_) {
-      // Static hosting without /api/snapshot
     }
 
     try {
