@@ -529,7 +529,7 @@ def parse_aihot_hot(raw_text: str) -> List[Dict[str, Any]]:
                 current["published_at"] = ts_m.group(1)
             cnt_m = re.search(r"（(\d+)\s*个）", rest)
             src_count = int(cnt_m.group(1)) if cnt_m else 1
-            src_part = re.split(r"（\d+\s*个）|·", rest)[0].strip()
+            src_part = re.split(r"（\d+\s*个）|\s+·\s+最新进展", rest)[0].strip()
             current["source_name"] = sanitize_text(src_part, max_len=72)
             current["metrics"]["source_count"] = src_count
             tier, tier_label = classify_tier(src_part, "aihot_hot", current["title"], float(src_count))
@@ -742,7 +742,8 @@ def titles_are_similar(title_a: str, title_b: str, threshold: float = 0.72) -> b
     if na == nb:
         return True
     if min(len(na), len(nb)) >= 10 and (na in nb or nb in na):
-        return True
+        if min(len(na), len(nb)) / max(len(na), len(nb)) >= 0.55:
+            return True
     ratio = SequenceMatcher(None, na, nb).ratio()
     if ratio >= threshold:
         return True

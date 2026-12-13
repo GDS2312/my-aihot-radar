@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-13 13:56:54",
-  "generated_at_iso": "2026-12-13T13:56:54",
+  "generated_at": "2026-12-13 13:58:42",
+  "generated_at_iso": "2026-12-13T13:58:42",
   "date_label": "2026-12-13",
   "headline": "OpenAI 11月营收目标大面积未达成，增长明显放缓",
   "default_watch_tags": [
@@ -19,8 +19,8 @@
     "aihot_home_url": "https://aihot.news",
     "proxy_used": true,
     "raw_total": 35,
-    "deduped_total": 33,
-    "merged_duplicates": 2,
+    "deduped_total": 34,
+    "merged_duplicates": 1,
     "noise_count": 2,
     "radar_hit_count": 22,
     "sources_ok": 4,
@@ -31,28 +31,28 @@
       "label": "AIHOT 热点",
       "ok": true,
       "count": 10,
-      "latency_ms": 1411,
+      "latency_ms": 1168,
       "error": ""
     },
     "aihot_daily": {
       "label": "AIHOT 日报",
       "ok": true,
       "count": 6,
-      "latency_ms": 2475,
+      "latency_ms": 1956,
       "error": ""
     },
     "github": {
       "label": "GitHub 开源",
       "ok": true,
       "count": 12,
-      "latency_ms": 3301,
+      "latency_ms": 3144,
       "error": ""
     },
     "hackernews": {
       "label": "Hacker News",
       "ok": true,
       "count": 7,
-      "latency_ms": 9057,
+      "latency_ms": 7537,
       "error": ""
     }
   },
@@ -61,9 +61,9 @@
       "id": "9c926249f9f9",
       "title": "OpenAI 发布 GPT-6.3 Astra，付费套餐用量提升 3 倍",
       "raw_title": "OpenAI 发布 GPT-6.3 Astra，付费套餐用量提升 3 倍",
-      "summary": "AIHOT 实时热点第 1 名，由 14 个独立信源同步聚焦（MarkTechPost、IT之家），最新进展 12-13 11:17。",
+      "summary": "AIHOT 实时热点第 1 名，由 14 个独立信源同步聚焦（MarkTechPost、IT之家·人工智能、Arena、Tibo、Aravind Srinivas、Artificial Analysis 等），最新进展 12-13 11:17。",
       "source_url": "https://aihot.news/items/mz54uur4c8h4i2f5qi6j6zn5d",
-      "source_name": "MarkTechPost、IT之家",
+      "source_name": "MarkTechPost、IT之家·人工智能、Arena、Tibo、Aravind Srinivas、Artificial Analysis 等",
       "channel": "aihot_hot",
       "channel_label": "AIHOT 实时热点",
       "wall_group": "aihot_hot",
@@ -140,9 +140,9 @@
       "id": "eeb091d31168",
       "title": "OpenAI 称内部模型解决多个数学难题",
       "raw_title": "OpenAI 称内部模型解决多个数学难题",
-      "summary": "AIHOT 实时热点第 2 名，由 1 个独立信源同步聚焦（IT之家），最新进展 12-13 07:08。",
+      "summary": "AIHOT 实时热点第 2 名，由 1 个独立信源同步聚焦（IT之家·人工智能），最新进展 12-13 07:08。",
       "source_url": "https://aihot.news/items/os0s391v220zpa3tcnvsdus23",
-      "source_name": "IT之家",
+      "source_name": "IT之家·人工智能",
       "channel": "aihot_hot",
       "channel_label": "AIHOT 实时热点",
       "wall_group": "aihot_hot",
@@ -174,43 +174,44 @@
       "also_in": []
     },
     {
-      "id": "199e6b7d1d70",
-      "title": "作者为 GPT-6.3 Astra 持久模式手搓自我打分提示语",
-      "raw_title": "作者为 GPT-6.3 Astra 持久模式手搓自我打分提示语",
-      "source_url": "https://aihot.news/items/l838nwkh4c0nd0x9o15ws8vl4",
-      "source_name": "卡尔的 AI 沃茨",
-      "channel": "aihot_daily",
-      "channel_label": "AIHOT 今日精选",
-      "wall_group": "aihot_daily",
-      "category": "技巧与观点",
+      "id": "d6066f829630",
+      "title": "GPT-6.3 Astra",
+      "raw_title": "GPT-6.3 Astra",
+      "summary": "Hacker News 热议（1721 赞 · 972 条讨论 · 来源 openai.com），由 sfkgtbor 分享。",
+      "source_url": "https://openai.com/index/introducing-gpt-6-3-astra/",
+      "source_name": "Hacker News · openai.com",
+      "channel": "hackernews",
+      "channel_label": "Hacker News AI",
+      "wall_group": "hn_github",
+      "category": "HN 社区热帖",
       "tier": "T1",
       "tier_label": "T1 官方一手",
-      "published_at": "2026-12-13",
+      "published_at": "12-12 02:57",
       "base_heat": 92,
       "is_headline": false,
-      "related": [],
+      "related": [
+        {
+          "title": "HN 原帖讨论（972 评论）",
+          "url": "https://news.ycombinator.com/item?id=50857431"
+        }
+      ],
       "metrics": {
-        "source_count": 1
+        "points": 1721,
+        "comments": 972
       },
-      "summary_is_placeholder": false,
-      "summary": "作者为 GPT-6.3 Astra Persistent Mode（持久模式）编写了一个新提示语，加入执行过程中自我打分和自我修正的逻辑。提示词要求模型开工前复述理解并确认红线、及格线和止损线，之后进入自我打回循环，逐项核查未通过就改到通过，最终按成品、自检证据和待人工复核事项三部分交卷。",
       "is_noise": false,
       "noise_reason": "",
       "matched_keywords": [],
       "radar_boost": 0,
       "radar_score": 99,
       "channels": [
-        "aihot_daily",
         "hackernews"
       ],
       "wall_groups": [
-        "aihot_daily",
         "hn_github"
       ],
-      "merged_count": 2,
-      "also_in": [
-        "Hacker News AI"
-      ]
+      "merged_count": 1,
+      "also_in": []
     },
     {
       "id": "01fb8e5d9544",
@@ -258,9 +259,9 @@
       "id": "d8ecc047e1cb",
       "title": "OpenAI 为 Codex 与 API 推出持久模式",
       "raw_title": "OpenAI 为 Codex 与 API 推出持久模式",
-      "summary": "AIHOT 实时热点第 3 名，由 4 个独立信源同步聚焦（IT之家），最新进展 12-13 08:22。",
+      "summary": "AIHOT 实时热点第 3 名，由 4 个独立信源同步聚焦（IT之家·人工智能、The Decoder：AI News、OpenAI、Noam Brown），最新进展 12-13 08:22。",
       "source_url": "https://aihot.news/items/ijrofyu8r934qmeocy5r371aq",
-      "source_name": "IT之家",
+      "source_name": "IT之家·人工智能、The Decoder：AI News、OpenAI、Noam Brown",
       "channel": "aihot_hot",
       "channel_label": "AIHOT 实时热点",
       "wall_group": "aihot_hot",
@@ -352,7 +353,7 @@
       "is_headline": false,
       "related": [],
       "metrics": {
-        "stars": 138133,
+        "stars": 138134,
         "forks": 21862,
         "language": "Rust",
         "curated": true
@@ -536,9 +537,9 @@
       "id": "3758bc2f7328",
       "title": "Anthropic 联创夫妇向近 2000 万美国儿童赠股",
       "raw_title": "Anthropic 联创夫妇向近 2000 万美国儿童赠股",
-      "summary": "AIHOT 实时热点第 6 名，由 2 个独立信源同步聚焦（IT之家），最新进展 12-12 09:30。",
+      "summary": "AIHOT 实时热点第 6 名，由 2 个独立信源同步聚焦（IT之家·人工智能、Rohan Paul），最新进展 12-12 09:30。",
       "source_url": "https://aihot.news/items/fhsy0bk5ooeglrqtr6kjv0k43",
-      "source_name": "IT之家",
+      "source_name": "IT之家·人工智能、Rohan Paul",
       "channel": "aihot_hot",
       "channel_label": "AIHOT 实时热点",
       "wall_group": "aihot_hot",
@@ -575,7 +576,7 @@
       "id": "7237dc557502",
       "title": "OpenAI's proof of the Extended Riemann Hypothesis passes lean checks",
       "raw_title": "OpenAI's proof of the Extended Riemann Hypothesis passes lean checks",
-      "summary": "Hacker News 热议（289 赞 · 149 条讨论 · 来源 math.mit.edu），由 pelican0 分享。",
+      "summary": "Hacker News 热议（289 赞 · 150 条讨论 · 来源 math.mit.edu），由 pelican0 分享。",
       "source_url": "https://math.mit.edu/~drew/erh/",
       "source_name": "Hacker News · math.mit.edu",
       "channel": "hackernews",
@@ -589,13 +590,13 @@
       "is_headline": false,
       "related": [
         {
-          "title": "HN 原帖讨论（149 评论）",
+          "title": "HN 原帖讨论（150 评论）",
           "url": "https://news.ycombinator.com/item?id=50870672"
         }
       ],
       "metrics": {
         "points": 289,
-        "comments": 149
+        "comments": 150
       },
       "is_noise": false,
       "noise_reason": "",
@@ -709,7 +710,7 @@
       "is_headline": false,
       "related": [],
       "metrics": {
-        "stars": 50061,
+        "stars": 50063,
         "forks": 2120,
         "language": "Dart",
         "curated": false
@@ -815,9 +816,9 @@
       "id": "e19eb1c5a5b9",
       "title": "OpenAI 首款消费级硬件推迟至 2027 年",
       "raw_title": "OpenAI 首款消费级硬件推迟至 2027 年",
-      "summary": "AIHOT 实时热点第 5 名，由 2 个独立信源同步聚焦（Rohan Paul、IT之家），最新进展 12-13 09:00。",
+      "summary": "AIHOT 实时热点第 5 名，由 2 个独立信源同步聚焦（Rohan Paul、IT之家·人工智能），最新进展 12-13 09:00。",
       "source_url": "https://aihot.news/items/b4tm38z105x2rlwewtwc04k2s",
-      "source_name": "Rohan Paul、IT之家",
+      "source_name": "Rohan Paul、IT之家·人工智能",
       "channel": "aihot_hot",
       "channel_label": "AIHOT 实时热点",
       "wall_group": "aihot_hot",
@@ -929,12 +930,47 @@
       "also_in": []
     },
     {
+      "id": "199e6b7d1d70",
+      "title": "作者为 GPT-6.3 Astra 持久模式手搓自我打分提示语",
+      "raw_title": "作者为 GPT-6.3 Astra 持久模式手搓自我打分提示语",
+      "source_url": "https://aihot.news/items/l838nwkh4c0nd0x9o15ws8vl4",
+      "source_name": "卡尔的 AI 沃茨",
+      "channel": "aihot_daily",
+      "channel_label": "AIHOT 今日精选",
+      "wall_group": "aihot_daily",
+      "category": "技巧与观点",
+      "tier": "T1.5",
+      "tier_label": "T1.5 权威精选",
+      "published_at": "2026-12-13",
+      "base_heat": 84,
+      "is_headline": false,
+      "related": [],
+      "metrics": {
+        "source_count": 1
+      },
+      "summary_is_placeholder": false,
+      "summary": "作者为 GPT-6.3 Astra Persistent Mode（持久模式）编写了一个新提示语，加入执行过程中自我打分和自我修正的逻辑。提示词要求模型开工前复述理解并确认红线、及格线和止损线，之后进入自我打回循环，逐项核查未通过就改到通过，最终按成品、自检证据和待人工复核事项三部分交卷。",
+      "is_noise": false,
+      "noise_reason": "",
+      "matched_keywords": [],
+      "radar_boost": 0,
+      "radar_score": 89,
+      "channels": [
+        "aihot_daily"
+      ],
+      "wall_groups": [
+        "aihot_daily"
+      ],
+      "merged_count": 1,
+      "also_in": []
+    },
+    {
       "id": "0a82445e7b86",
       "title": "OpenAI 第四季度营收未达内部目标",
       "raw_title": "OpenAI 第四季度营收未达内部目标",
-      "summary": "AIHOT 实时热点第 7 名，由 3 个独立信源同步聚焦（TechCrunch：AI、IT之家），最新进展 12-13 01:27。",
+      "summary": "AIHOT 实时热点第 7 名，由 3 个独立信源同步聚焦（TechCrunch：AI、IT之家·人工智能、Rohan Paul），最新进展 12-13 01:27。",
       "source_url": "https://aihot.news/items/ba11d27bcgmgsm9xksm1x4zhm",
-      "source_name": "TechCrunch：AI、IT之家",
+      "source_name": "TechCrunch：AI、IT之家·人工智能、Rohan Paul",
       "channel": "aihot_hot",
       "channel_label": "AIHOT 实时热点",
       "wall_group": "aihot_hot",
@@ -1238,7 +1274,7 @@
       "id": "f39f24ca3fab",
       "title": "Algebraic Independence of Odd Zeta Values [pdf]",
       "raw_title": "Algebraic Independence of Odd Zeta Values [pdf]",
-      "summary": "Hacker News 热议（56 赞 · 18 条讨论 · 来源 github.com），由 scuppernong 分享。",
+      "summary": "Hacker News 热议（57 赞 · 18 条讨论 · 来源 github.com），由 scuppernong 分享。",
       "source_url": "https://github.com/openai/math/blob/main/preprints/Algebraic-independence-of-odd-zeta-values-December-11-2026/paper.pdf",
       "source_name": "Hacker News · github.com",
       "channel": "hackernews",
@@ -1257,7 +1293,7 @@
         }
       ],
       "metrics": {
-        "points": 56,
+        "points": 57,
         "comments": 18
       },
       "is_noise": false,
@@ -1535,9 +1571,9 @@
         "id": "9c926249f9f9",
         "title": "OpenAI 发布 GPT-6.3 Astra，付费套餐用量提升 3 倍",
         "raw_title": "OpenAI 发布 GPT-6.3 Astra，付费套餐用量提升 3 倍",
-        "summary": "AIHOT 实时热点第 1 名，由 14 个独立信源同步聚焦（MarkTechPost、IT之家），最新进展 12-13 11:17。",
+        "summary": "AIHOT 实时热点第 1 名，由 14 个独立信源同步聚焦（MarkTechPost、IT之家·人工智能、Arena、Tibo、Aravind Srinivas、Artificial Analysis 等），最新进展 12-13 11:17。",
         "source_url": "https://aihot.news/items/mz54uur4c8h4i2f5qi6j6zn5d",
-        "source_name": "MarkTechPost、IT之家",
+        "source_name": "MarkTechPost、IT之家·人工智能、Arena、Tibo、Aravind Srinivas、Artificial Analysis 等",
         "channel": "aihot_hot",
         "channel_label": "AIHOT 实时热点",
         "wall_group": "aihot_hot",
@@ -1564,9 +1600,9 @@
         "id": "eeb091d31168",
         "title": "OpenAI 称内部模型解决多个数学难题",
         "raw_title": "OpenAI 称内部模型解决多个数学难题",
-        "summary": "AIHOT 实时热点第 2 名，由 1 个独立信源同步聚焦（IT之家），最新进展 12-13 07:08。",
+        "summary": "AIHOT 实时热点第 2 名，由 1 个独立信源同步聚焦（IT之家·人工智能），最新进展 12-13 07:08。",
         "source_url": "https://aihot.news/items/os0s391v220zpa3tcnvsdus23",
-        "source_name": "IT之家",
+        "source_name": "IT之家·人工智能",
         "channel": "aihot_hot",
         "channel_label": "AIHOT 实时热点",
         "wall_group": "aihot_hot",
@@ -1593,9 +1629,9 @@
         "id": "d8ecc047e1cb",
         "title": "OpenAI 为 Codex 与 API 推出持久模式",
         "raw_title": "OpenAI 为 Codex 与 API 推出持久模式",
-        "summary": "AIHOT 实时热点第 3 名，由 4 个独立信源同步聚焦（IT之家），最新进展 12-13 08:22。",
+        "summary": "AIHOT 实时热点第 3 名，由 4 个独立信源同步聚焦（IT之家·人工智能、The Decoder：AI News、OpenAI、Noam Brown），最新进展 12-13 08:22。",
         "source_url": "https://aihot.news/items/ijrofyu8r934qmeocy5r371aq",
-        "source_name": "IT之家",
+        "source_name": "IT之家·人工智能、The Decoder：AI News、OpenAI、Noam Brown",
         "channel": "aihot_hot",
         "channel_label": "AIHOT 实时热点",
         "wall_group": "aihot_hot",
@@ -1653,9 +1689,9 @@
         "id": "e19eb1c5a5b9",
         "title": "OpenAI 首款消费级硬件推迟至 2027 年",
         "raw_title": "OpenAI 首款消费级硬件推迟至 2027 年",
-        "summary": "AIHOT 实时热点第 5 名，由 2 个独立信源同步聚焦（Rohan Paul、IT之家），最新进展 12-13 09:00。",
+        "summary": "AIHOT 实时热点第 5 名，由 2 个独立信源同步聚焦（Rohan Paul、IT之家·人工智能），最新进展 12-13 09:00。",
         "source_url": "https://aihot.news/items/b4tm38z105x2rlwewtwc04k2s",
-        "source_name": "Rohan Paul、IT之家",
+        "source_name": "Rohan Paul、IT之家·人工智能",
         "channel": "aihot_hot",
         "channel_label": "AIHOT 实时热点",
         "wall_group": "aihot_hot",
@@ -1682,9 +1718,9 @@
         "id": "3758bc2f7328",
         "title": "Anthropic 联创夫妇向近 2000 万美国儿童赠股",
         "raw_title": "Anthropic 联创夫妇向近 2000 万美国儿童赠股",
-        "summary": "AIHOT 实时热点第 6 名，由 2 个独立信源同步聚焦（IT之家），最新进展 12-12 09:30。",
+        "summary": "AIHOT 实时热点第 6 名，由 2 个独立信源同步聚焦（IT之家·人工智能、Rohan Paul），最新进展 12-12 09:30。",
         "source_url": "https://aihot.news/items/fhsy0bk5ooeglrqtr6kjv0k43",
-        "source_name": "IT之家",
+        "source_name": "IT之家·人工智能、Rohan Paul",
         "channel": "aihot_hot",
         "channel_label": "AIHOT 实时热点",
         "wall_group": "aihot_hot",
@@ -1713,9 +1749,9 @@
         "id": "0a82445e7b86",
         "title": "OpenAI 第四季度营收未达内部目标",
         "raw_title": "OpenAI 第四季度营收未达内部目标",
-        "summary": "AIHOT 实时热点第 7 名，由 3 个独立信源同步聚焦（TechCrunch：AI、IT之家），最新进展 12-13 01:27。",
+        "summary": "AIHOT 实时热点第 7 名，由 3 个独立信源同步聚焦（TechCrunch：AI、IT之家·人工智能、Rohan Paul），最新进展 12-13 01:27。",
         "source_url": "https://aihot.news/items/ba11d27bcgmgsm9xksm1x4zhm",
-        "source_name": "TechCrunch：AI、IT之家",
+        "source_name": "TechCrunch：AI、IT之家·人工智能、Rohan Paul",
         "channel": "aihot_hot",
         "channel_label": "AIHOT 实时热点",
         "wall_group": "aihot_hot",
@@ -1900,7 +1936,7 @@
         "id": "7237dc557502",
         "title": "OpenAI's proof of the Extended Riemann Hypothesis passes lean checks",
         "raw_title": "OpenAI's proof of the Extended Riemann Hypothesis passes lean checks",
-        "summary": "Hacker News 热议（289 赞 · 149 条讨论 · 来源 math.mit.edu），由 pelican0 分享。",
+        "summary": "Hacker News 热议（289 赞 · 150 条讨论 · 来源 math.mit.edu），由 pelican0 分享。",
         "source_url": "https://math.mit.edu/~drew/erh/",
         "source_name": "Hacker News · math.mit.edu",
         "channel": "hackernews",
@@ -1914,13 +1950,13 @@
         "is_headline": false,
         "related": [
           {
-            "title": "HN 原帖讨论（149 评论）",
+            "title": "HN 原帖讨论（150 评论）",
             "url": "https://news.ycombinator.com/item?id=50870672"
           }
         ],
         "metrics": {
           "points": 289,
-          "comments": 149
+          "comments": 150
         },
         "is_noise": false,
         "noise_reason": "",
@@ -1981,7 +2017,7 @@
         "is_headline": false,
         "related": [],
         "metrics": {
-          "stars": 138133,
+          "stars": 138134,
           "forks": 21862,
           "language": "Rust",
           "curated": true
@@ -2110,7 +2146,7 @@
         "is_headline": false,
         "related": [],
         "metrics": {
-          "stars": 50061,
+          "stars": 50063,
           "forks": 2120,
           "language": "Dart",
           "curated": false
@@ -2385,7 +2421,7 @@
         "id": "f39f24ca3fab",
         "title": "Algebraic Independence of Odd Zeta Values [pdf]",
         "raw_title": "Algebraic Independence of Odd Zeta Values [pdf]",
-        "summary": "Hacker News 热议（56 赞 · 18 条讨论 · 来源 github.com），由 scuppernong 分享。",
+        "summary": "Hacker News 热议（57 赞 · 18 条讨论 · 来源 github.com），由 scuppernong 分享。",
         "source_url": "https://github.com/openai/math/blob/main/preprints/Algebraic-independence-of-odd-zeta-values-December-11-2026/paper.pdf",
         "source_name": "Hacker News · github.com",
         "channel": "hackernews",
@@ -2404,7 +2440,7 @@
           }
         ],
         "metrics": {
-          "points": 56,
+          "points": 57,
           "comments": 18
         },
         "is_noise": false,
