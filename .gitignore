@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+.radar.pid
+.radar.log
+.DS_Store
+data/*.tmp
+dist-gh-pages/

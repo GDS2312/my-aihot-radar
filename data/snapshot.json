@@ -1,0 +1,2454 @@
+{
+  "schema_version": 1,
+  "generated_at": "2026-12-13 13:56:54",
+  "generated_at_iso": "2026-12-13T13:56:54",
+  "date_label": "2026-12-13",
+  "headline": "OpenAI 11月营收目标大面积未达成，增长明显放缓",
+  "default_watch_tags": [
+    "Agent",
+    "Claude",
+    "Gemini",
+    "AI网关",
+    "政企",
+    "开源",
+    "视频",
+    "MCP"
+  ],
+  "meta": {
+    "app_name": "我的个人 AI 热点雷达站",
+    "aihot_home_url": "https://aihot.news",
+    "proxy_used": true,
+    "raw_total": 35,
+    "deduped_total": 33,
+    "merged_duplicates": 2,
+    "noise_count": 2,
+    "radar_hit_count": 22,
+    "sources_ok": 4,
+    "sources_total": 4
+  },
+  "sources": {
+    "aihot_hot": {
+      "label": "AIHOT 热点",
+      "ok": true,
+      "count": 10,
+      "latency_ms": 1411,
+      "error": ""
+    },
+    "aihot_daily": {
+      "label": "AIHOT 日报",
+      "ok": true,
+      "count": 6,
+      "latency_ms": 2475,
+      "error": ""
+    },
+    "github": {
+      "label": "GitHub 开源",
+      "ok": true,
+      "count": 12,
+      "latency_ms": 3301,
+      "error": ""
+    },
+    "hackernews": {
+      "label": "Hacker News",
+      "ok": true,
+      "count": 7,
+      "latency_ms": 9057,
+      "error": ""
+    }
+  },
+  "items": [
+    {
+      "id": "9c926249f9f9",
+      "title": "OpenAI 发布 GPT-6.3 Astra，付费套餐用量提升 3 倍",
+      "raw_title": "OpenAI 发布 GPT-6.3 Astra，付费套餐用量提升 3 倍",
+      "summary": "AIHOT 实时热点第 1 名，由 14 个独立信源同步聚焦（MarkTechPost、IT之家），最新进展 12-13 11:17。",
+      "source_url": "https://aihot.news/items/mz54uur4c8h4i2f5qi6j6zn5d",
+      "source_name": "MarkTechPost、IT之家",
+      "channel": "aihot_hot",
+      "channel_label": "AIHOT 实时热点",
+      "wall_group": "aihot_hot",
+      "category": "热榜 #1",
+      "rank": 1,
+      "tier": "T1",
+      "tier_label": "T1 官方一手",
+      "published_at": "12-13 11:17",
+      "base_heat": 96,
+      "is_headline": true,
+      "related": [],
+      "metrics": {
+        "source_count": 14,
+        "rank": 1
+      },
+      "story_api_url": "https://aihot.news/api/v1/agent/stories/efef26d9-76ad-48e2-970d-ed4dd1b520d2",
+      "is_noise": false,
+      "noise_reason": "",
+      "matched_keywords": [],
+      "radar_boost": 0,
+      "radar_score": 99,
+      "channels": [
+        "aihot_hot"
+      ],
+      "wall_groups": [
+        "aihot_hot"
+      ],
+      "merged_count": 2,
+      "also_in": []
+    },
+    {
+      "id": "f2fbf011d13a",
+      "title": "OpenAI 11月营收目标大面积未达成，增长明显放缓",
+      "raw_title": "OpenAI 11月营收目标大面积未达成，增长明显放缓",
+      "source_url": "https://aihot.news/items/ad7qr5798pxasn5gcbisi2a6z",
+      "source_name": "TechCrunch：AI",
+      "channel": "aihot_daily",
+      "channel_label": "AIHOT 今日精选",
+      "wall_group": "aihot_daily",
+      "category": "行业动态",
+      "tier": "T1",
+      "tier_label": "T1 官方一手",
+      "published_at": "2026-12-13",
+      "base_heat": 88,
+      "is_headline": true,
+      "related": [
+        {
+          "title": "OpenAI 11 月几乎全部季度目标未达成，仍瞄准 2027 上半年 IPO",
+          "url": "https://aihot.news/items/s3crmz1h2bqzw4d6nhhozwn8b"
+        }
+      ],
+      "metrics": {
+        "source_count": 4
+      },
+      "summary_is_placeholder": false,
+      "summary": "据《华尔街日报》报道，OpenAI 11月多数营收目标未达成，企业产品销售额差 42%，企业客户销售环比仅增 1%，消费者业务增 6%，年化营收约 500 亿美元。放缓可能原因是年内降价和 GPT 6.2 反响平平，公司希望刚发布的 6.3 Astra 能扭转局面。",
+      "is_noise": false,
+      "noise_reason": "",
+      "matched_keywords": [
+        "政企"
+      ],
+      "radar_boost": 10,
+      "radar_score": 99,
+      "channels": [
+        "aihot_daily"
+      ],
+      "wall_groups": [
+        "aihot_daily"
+      ],
+      "merged_count": 1,
+      "also_in": []
+    },
+    {
+      "id": "eeb091d31168",
+      "title": "OpenAI 称内部模型解决多个数学难题",
+      "raw_title": "OpenAI 称内部模型解决多个数学难题",
+      "summary": "AIHOT 实时热点第 2 名，由 1 个独立信源同步聚焦（IT之家），最新进展 12-13 07:08。",
+      "source_url": "https://aihot.news/items/os0s391v220zpa3tcnvsdus23",
+      "source_name": "IT之家",
+      "channel": "aihot_hot",
+      "channel_label": "AIHOT 实时热点",
+      "wall_group": "aihot_hot",
+      "category": "热榜 #2",
+      "rank": 2,
+      "tier": "T1",
+      "tier_label": "T1 官方一手",
+      "published_at": "12-13 07:08",
+      "base_heat": 93,
+      "is_headline": false,
+      "related": [],
+      "metrics": {
+        "source_count": 1,
+        "rank": 2
+      },
+      "story_api_url": "https://aihot.news/api/v1/agent/stories/306ee482-e54c-4938-b0b1-0506a87580d8",
+      "is_noise": false,
+      "noise_reason": "",
+      "matched_keywords": [],
+      "radar_boost": 0,
+      "radar_score": 99,
+      "channels": [
+        "aihot_hot"
+      ],
+      "wall_groups": [
+        "aihot_hot"
+      ],
+      "merged_count": 1,
+      "also_in": []
+    },
+    {
+      "id": "199e6b7d1d70",
+      "title": "作者为 GPT-6.3 Astra 持久模式手搓自我打分提示语",
+      "raw_title": "作者为 GPT-6.3 Astra 持久模式手搓自我打分提示语",
+      "source_url": "https://aihot.news/items/l838nwkh4c0nd0x9o15ws8vl4",
+      "source_name": "卡尔的 AI 沃茨",
+      "channel": "aihot_daily",
+      "channel_label": "AIHOT 今日精选",
+      "wall_group": "aihot_daily",
+      "category": "技巧与观点",
+      "tier": "T1",
+      "tier_label": "T1 官方一手",
+      "published_at": "2026-12-13",
+      "base_heat": 92,
+      "is_headline": false,
+      "related": [],
+      "metrics": {
+        "source_count": 1
+      },
+      "summary_is_placeholder": false,
+      "summary": "作者为 GPT-6.3 Astra Persistent Mode（持久模式）编写了一个新提示语，加入执行过程中自我打分和自我修正的逻辑。提示词要求模型开工前复述理解并确认红线、及格线和止损线，之后进入自我打回循环，逐项核查未通过就改到通过，最终按成品、自检证据和待人工复核事项三部分交卷。",
+      "is_noise": false,
+      "noise_reason": "",
+      "matched_keywords": [],
+      "radar_boost": 0,
+      "radar_score": 99,
+      "channels": [
+        "aihot_daily",
+        "hackernews"
+      ],
+      "wall_groups": [
+        "aihot_daily",
+        "hn_github"
+      ],
+      "merged_count": 2,
+      "also_in": [
+        "Hacker News AI"
+      ]
+    },
+    {
+      "id": "01fb8e5d9544",
+      "title": "The abc conjecture [pdf]",
+      "raw_title": "The abc conjecture [pdf]",
+      "summary": "Hacker News 热议（526 赞 · 495 条讨论 · 来源 github.com），由 asdfologist 分享。",
+      "source_url": "https://github.com/openai/math/blob/main/preprints/The-abc-conjecture-December-11-2026/paper.pdf",
+      "source_name": "Hacker News · github.com",
+      "channel": "hackernews",
+      "channel_label": "Hacker News AI",
+      "wall_group": "hn_github",
+      "category": "HN 社区热帖",
+      "tier": "T1.5",
+      "tier_label": "T1.5 权威精选",
+      "published_at": "12-13 02:11",
+      "base_heat": 92,
+      "is_headline": false,
+      "related": [
+        {
+          "title": "HN 原帖讨论（495 评论）",
+          "url": "https://news.ycombinator.com/item?id=50867875"
+        }
+      ],
+      "metrics": {
+        "points": 526,
+        "comments": 495
+      },
+      "is_noise": false,
+      "noise_reason": "",
+      "matched_keywords": [
+        "开源"
+      ],
+      "radar_boost": 10,
+      "radar_score": 99,
+      "channels": [
+        "hackernews"
+      ],
+      "wall_groups": [
+        "hn_github"
+      ],
+      "merged_count": 1,
+      "also_in": []
+    },
+    {
+      "id": "d8ecc047e1cb",
+      "title": "OpenAI 为 Codex 与 API 推出持久模式",
+      "raw_title": "OpenAI 为 Codex 与 API 推出持久模式",
+      "summary": "AIHOT 实时热点第 3 名，由 4 个独立信源同步聚焦（IT之家），最新进展 12-13 08:22。",
+      "source_url": "https://aihot.news/items/ijrofyu8r934qmeocy5r371aq",
+      "source_name": "IT之家",
+      "channel": "aihot_hot",
+      "channel_label": "AIHOT 实时热点",
+      "wall_group": "aihot_hot",
+      "category": "热榜 #3",
+      "rank": 3,
+      "tier": "T1",
+      "tier_label": "T1 官方一手",
+      "published_at": "12-13 08:22",
+      "base_heat": 90,
+      "is_headline": false,
+      "related": [],
+      "metrics": {
+        "source_count": 4,
+        "rank": 3
+      },
+      "story_api_url": "https://aihot.news/api/v1/agent/stories/040b5471-9087-45d7-8935-02cf17058a48",
+      "is_noise": false,
+      "noise_reason": "",
+      "matched_keywords": [
+        "Agent"
+      ],
+      "radar_boost": 10,
+      "radar_score": 99,
+      "channels": [
+        "aihot_hot"
+      ],
+      "wall_groups": [
+        "aihot_hot"
+      ],
+      "merged_count": 1,
+      "also_in": []
+    },
+    {
+      "id": "6db81bba756f",
+      "title": "anthropics/claude-code（159.1k★ · TypeScript）",
+      "raw_title": "anthropics/claude-code",
+      "summary": "Claude Code is an agentic coding tool that lives in your terminal, understands your codebase, and helps you code faster by executing routine tasks, explaining complex code, and handling git workflows - all through natural language commands.（近期更新 2026-12-12 · 25150 Forks）",
+      "source_url": "https://github.com/anthropics/claude-code",
+      "source_name": "GitHub 重点追踪",
+      "channel": "github",
+      "channel_label": "GitHub 开源趋势",
+      "wall_group": "hn_github",
+      "category": "开源项目",
+      "tier": "T1",
+      "tier_label": "T1 官方一手",
+      "published_at": "2026-12-12",
+      "base_heat": 90,
+      "is_headline": false,
+      "related": [],
+      "metrics": {
+        "stars": 159113,
+        "forks": 25150,
+        "language": "TypeScript",
+        "curated": true
+      },
+      "is_noise": false,
+      "noise_reason": "",
+      "matched_keywords": [
+        "Agent",
+        "Claude",
+        "开源"
+      ],
+      "radar_boost": 24,
+      "radar_score": 99,
+      "channels": [
+        "github"
+      ],
+      "wall_groups": [
+        "hn_github"
+      ],
+      "merged_count": 1,
+      "also_in": []
+    },
+    {
+      "id": "8a8986e4ecc4",
+      "title": "openai/codex（138.1k★ · Rust）",
+      "raw_title": "openai/codex",
+      "summary": "Lightweight coding agent that runs in your terminal（近期更新 2026-12-13 · 21862 Forks）",
+      "source_url": "https://github.com/openai/codex",
+      "source_name": "GitHub 重点追踪",
+      "channel": "github",
+      "channel_label": "GitHub 开源趋势",
+      "wall_group": "hn_github",
+      "category": "开源项目",
+      "tier": "T1",
+      "tier_label": "T1 官方一手",
+      "published_at": "2026-12-13",
+      "base_heat": 90,
+      "is_headline": false,
+      "related": [],
+      "metrics": {
+        "stars": 138133,
+        "forks": 21862,
+        "language": "Rust",
+        "curated": true
+      },
+      "is_noise": false,
+      "noise_reason": "",
+      "matched_keywords": [
+        "Agent",
+        "开源"
+      ],
+      "radar_boost": 20,
+      "radar_score": 99,
+      "channels": [
+        "github"
+      ],
+      "wall_groups": [
+        "hn_github"
+      ],
+      "merged_count": 1,
+      "also_in": []
+    },
+    {
+      "id": "713c4174beb1",
+      "title": "browser-use/browser-use（123.3k★ · Python）",
+      "raw_title": "browser-use/browser-use",
+      "summary": "Stealth browser infrastructure for AI agents. 90.5% through bot walls on Stealth Bench V2, #1 of 7.（近期更新 2026-12-12 · 13822 Forks · 标签: ai-agents, ai-tools, browser-agent, browser-automation）",
+      "source_url": "https://github.com/browser-use/browser-use",
+      "source_name": "GitHub 重点追踪",
+      "channel": "github",
+      "channel_label": "GitHub 开源趋势",
+      "wall_group": "hn_github",
+      "category": "开源项目",
+      "tier": "T1.5",
+      "tier_label": "T1.5 权威精选",
+      "published_at": "2026-12-12",
+      "base_heat": 90,
+      "is_headline": false,
+      "related": [],
+      "metrics": {
+        "stars": 123337,
+        "forks": 13822,
+        "language": "Python",
+        "curated": true
+      },
+      "is_noise": false,
+      "noise_reason": "",
+      "matched_keywords": [
+        "Agent",
+        "开源"
+      ],
+      "radar_boost": 20,
+      "radar_score": 99,
+      "channels": [
+        "github"
+      ],
+      "wall_groups": [
+        "hn_github"
+      ],
+      "merged_count": 1,
+      "also_in": []
+    },
+    {
+      "id": "1ee23471e6b5",
+      "title": "modelcontextprotocol/servers（92.8k★ · TypeScript）",
+      "raw_title": "modelcontextprotocol/servers",
+      "summary": "Model Context Protocol Reference Servers（近期更新 2026-12-11 · 12064 Forks）",
+      "source_url": "https://github.com/modelcontextprotocol/servers",
+      "source_name": "GitHub 重点追踪",
+      "channel": "github",
+      "channel_label": "GitHub 开源趋势",
+      "wall_group": "hn_github",
+      "category": "开源项目",
+      "tier": "T1",
+      "tier_label": "T1 官方一手",
+      "published_at": "2026-12-11",
+      "base_heat": 90,
+      "is_headline": false,
+      "related": [],
+      "metrics": {
+        "stars": 92800,
+        "forks": 12064,
+        "language": "TypeScript",
+        "curated": true
+      },
+      "is_noise": false,
+      "noise_reason": "",
+      "matched_keywords": [
+        "开源",
+        "MCP"
+      ],
+      "radar_boost": 20,
+      "radar_score": 99,
+      "channels": [
+        "github"
+      ],
+      "wall_groups": [
+        "hn_github"
+      ],
+      "merged_count": 1,
+      "also_in": []
+    },
+    {
+      "id": "002e081e9d57",
+      "title": "NousResearch/hermes-agent（271.2k★ · Python）",
+      "raw_title": "NousResearch/hermes-agent",
+      "summary": "The agent that grows with you（近期更新 2026-12-13 · 62209 Forks · 标签: ai, ai-agent, ai-agents, anthropic）",
+      "source_url": "https://github.com/NousResearch/hermes-agent",
+      "source_name": "GitHub AI 趋势",
+      "channel": "github",
+      "channel_label": "GitHub 开源趋势",
+      "wall_group": "hn_github",
+      "category": "开源项目",
+      "tier": "T1.5",
+      "tier_label": "T1.5 权威精选",
+      "published_at": "2026-12-13",
+      "base_heat": 88,
+      "is_headline": false,
+      "related": [],
+      "metrics": {
+        "stars": 271224,
+        "forks": 62209,
+        "language": "Python",
+        "curated": false
+      },
+      "is_noise": false,
+      "noise_reason": "",
+      "matched_keywords": [
+        "Agent",
+        "Claude",
+        "开源"
+      ],
+      "radar_boost": 24,
+      "radar_score": 99,
+      "channels": [
+        "github"
+      ],
+      "wall_groups": [
+        "hn_github"
+      ],
+      "merged_count": 1,
+      "also_in": []
+    },
+    {
+      "id": "eb45f5a6c458",
+      "title": "Anthropic 的 Ado Kukic 演示 Claude Code 新增 Learn by Doing 输出风格",
+      "raw_title": "Anthropic 的 Ado Kukic 演示 Claude Code 新增 Learn by Doing 输出风格",
+      "source_url": "https://aihot.news/items/rzr09pozfe2kkttrojcrtdb2s",
+      "source_name": "Ado Kukic",
+      "channel": "aihot_daily",
+      "channel_label": "AIHOT 今日精选",
+      "wall_group": "aihot_daily",
+      "category": "产品发布/更新",
+      "tier": "T1",
+      "tier_label": "T1 官方一手",
+      "published_at": "2026-12-13",
+      "base_heat": 84,
+      "is_headline": false,
+      "related": [],
+      "metrics": {
+        "source_count": 1
+      },
+      "summary_is_placeholder": false,
+      "summary": "Anthropic 开发者关系的 Ado Kukic 演示 Claude Code 的 Learn by Doing 输出风格：Claude 给出含 Context、Your Task 和 Guidance 的提示后暂停，等你写完代码并确认，它会先点评一条见解再继续。开启方式为在 v2.1.269 及以上版本运行 /output-style learning。",
+      "is_noise": false,
+      "noise_reason": "",
+      "matched_keywords": [
+        "Claude"
+      ],
+      "radar_boost": 10,
+      "radar_score": 99,
+      "channels": [
+        "aihot_daily"
+      ],
+      "wall_groups": [
+        "aihot_daily"
+      ],
+      "merged_count": 1,
+      "also_in": []
+    },
+    {
+      "id": "3758bc2f7328",
+      "title": "Anthropic 联创夫妇向近 2000 万美国儿童赠股",
+      "raw_title": "Anthropic 联创夫妇向近 2000 万美国儿童赠股",
+      "summary": "AIHOT 实时热点第 6 名，由 2 个独立信源同步聚焦（IT之家），最新进展 12-12 09:30。",
+      "source_url": "https://aihot.news/items/fhsy0bk5ooeglrqtr6kjv0k43",
+      "source_name": "IT之家",
+      "channel": "aihot_hot",
+      "channel_label": "AIHOT 实时热点",
+      "wall_group": "aihot_hot",
+      "category": "热榜 #6",
+      "rank": 6,
+      "tier": "T1",
+      "tier_label": "T1 官方一手",
+      "published_at": "12-12 09:30",
+      "base_heat": 81,
+      "is_headline": false,
+      "related": [],
+      "metrics": {
+        "source_count": 2,
+        "rank": 6
+      },
+      "story_api_url": "https://aihot.news/api/v1/agent/stories/290719e6-e4be-43b9-a355-fff1e957bf5b",
+      "is_noise": false,
+      "noise_reason": "",
+      "matched_keywords": [
+        "Claude"
+      ],
+      "radar_boost": 10,
+      "radar_score": 99,
+      "channels": [
+        "aihot_hot"
+      ],
+      "wall_groups": [
+        "aihot_hot"
+      ],
+      "merged_count": 1,
+      "also_in": []
+    },
+    {
+      "id": "7237dc557502",
+      "title": "OpenAI's proof of the Extended Riemann Hypothesis passes lean checks",
+      "raw_title": "OpenAI's proof of the Extended Riemann Hypothesis passes lean checks",
+      "summary": "Hacker News 热议（289 赞 · 149 条讨论 · 来源 math.mit.edu），由 pelican0 分享。",
+      "source_url": "https://math.mit.edu/~drew/erh/",
+      "source_name": "Hacker News · math.mit.edu",
+      "channel": "hackernews",
+      "channel_label": "Hacker News AI",
+      "wall_group": "hn_github",
+      "category": "HN 社区热帖",
+      "tier": "T1",
+      "tier_label": "T1 官方一手",
+      "published_at": "12-13 06:48",
+      "base_heat": 81,
+      "is_headline": false,
+      "related": [
+        {
+          "title": "HN 原帖讨论（149 评论）",
+          "url": "https://news.ycombinator.com/item?id=50870672"
+        }
+      ],
+      "metrics": {
+        "points": 289,
+        "comments": 149
+      },
+      "is_noise": false,
+      "noise_reason": "",
+      "matched_keywords": [
+        "开源"
+      ],
+      "radar_boost": 10,
+      "radar_score": 99,
+      "channels": [
+        "hackernews"
+      ],
+      "wall_groups": [
+        "hn_github"
+      ],
+      "merged_count": 1,
+      "also_in": []
+    },
+    {
+      "id": "538a2f57380e",
+      "title": "PostHog 披露遭链式攻击事件，329 个第三方 AI 提供商密钥泄露",
+      "raw_title": "PostHog 披露遭链式攻击事件，329 个第三方 AI 提供商密钥泄露",
+      "source_url": "https://aihot.news/items/f3sc75a437naq0c3l7o6bdwh2",
+      "source_name": "Hacker News：AI 热帖",
+      "channel": "aihot_daily",
+      "channel_label": "AIHOT 今日精选",
+      "wall_group": "aihot_daily",
+      "category": "行业动态",
+      "tier": "T1.5",
+      "tier_label": "T1.5 权威精选",
+      "published_at": "2026-12-13",
+      "base_heat": 80,
+      "is_headline": false,
+      "related": [],
+      "metrics": {
+        "source_count": 1
+      },
+      "summary_is_placeholder": false,
+      "summary": "PostHog 安全团队披露，12 月 6 日至 8 日攻击者利用 MCP 服务器漏洞、SQL 注入和权限校验缺陷链式入侵其内部系统，目标是 OpenAI、Anthropic、Google 等提供商的 AI 推理密钥，共窃取 329 个密钥并查看 321 名客户的姓名和邮箱，影响不足 0.5% 的使用组织。",
+      "is_noise": false,
+      "noise_reason": "",
+      "matched_keywords": [
+        "Claude",
+        "MCP"
+      ],
+      "radar_boost": 20,
+      "radar_score": 99,
+      "channels": [
+        "aihot_daily"
+      ],
+      "wall_groups": [
+        "aihot_daily"
+      ],
+      "merged_count": 1,
+      "also_in": []
+    },
+    {
+      "id": "fc60cbfee35e",
+      "title": "Thinking Machines 开源循环模型 Inkling 2 Mini",
+      "raw_title": "Thinking Machines 开源循环模型 Inkling 2 Mini",
+      "summary": "AIHOT 实时热点第 8 名，由 2 个独立信源同步聚焦（MarkTechPost、Thinking Machines），最新进展 12-12 08:56。",
+      "source_url": "https://aihot.news/items/y7nk77dxae51qwi826gpmvbho",
+      "source_name": "MarkTechPost、Thinking Machines",
+      "channel": "aihot_hot",
+      "channel_label": "AIHOT 实时热点",
+      "wall_group": "aihot_hot",
+      "category": "热榜 #8",
+      "rank": 8,
+      "tier": "T1",
+      "tier_label": "T1 官方一手",
+      "published_at": "12-12 08:56",
+      "base_heat": 75,
+      "is_headline": false,
+      "related": [],
+      "metrics": {
+        "source_count": 2,
+        "rank": 8
+      },
+      "story_api_url": "https://aihot.news/api/v1/agent/stories/0cf0f02a-0464-43db-b253-ed1878937b74",
+      "is_noise": false,
+      "noise_reason": "",
+      "matched_keywords": [
+        "开源",
+        "视频"
+      ],
+      "radar_boost": 20,
+      "radar_score": 99,
+      "channels": [
+        "aihot_hot"
+      ],
+      "wall_groups": [
+        "aihot_hot"
+      ],
+      "merged_count": 1,
+      "also_in": []
+    },
+    {
+      "id": "08d1317d11b3",
+      "title": "ccch1mneyyy/dsh-Go（50.1k★ · Dart）",
+      "raw_title": "ccch1mneyyy/dsh-Go",
+      "summary": "dsh-go — DeepSeek Harness 装进口袋：手机本机运行，也能遥控你的电脑。（近期更新 2026-12-13 · 2120 Forks · 标签: ai-agent, android, android-app, coding-agent）",
+      "source_url": "https://github.com/ccch1mneyyy/dsh-Go",
+      "source_name": "GitHub AI 趋势",
+      "channel": "github",
+      "channel_label": "GitHub 开源趋势",
+      "wall_group": "hn_github",
+      "category": "开源项目",
+      "tier": "T1.5",
+      "tier_label": "T1.5 权威精选",
+      "published_at": "2026-12-13",
+      "base_heat": 74,
+      "is_headline": false,
+      "related": [],
+      "metrics": {
+        "stars": 50061,
+        "forks": 2120,
+        "language": "Dart",
+        "curated": false
+      },
+      "is_noise": false,
+      "noise_reason": "",
+      "matched_keywords": [
+        "Agent",
+        "开源"
+      ],
+      "radar_boost": 20,
+      "radar_score": 99,
+      "channels": [
+        "github"
+      ],
+      "wall_groups": [
+        "hn_github"
+      ],
+      "merged_count": 1,
+      "also_in": []
+    },
+    {
+      "id": "64a8b8ccbebf",
+      "title": "Search smuggling: AI rigs its research to prove its point",
+      "raw_title": "Search smuggling: AI rigs its research to prove its point",
+      "summary": "Hacker News 热议（715 赞 · 200 条讨论 · 来源 danshapiro.com），由 LatentFox 分享。",
+      "source_url": "https://www.danshapiro.com/blog/2026/12/search-smuggling/",
+      "source_name": "Hacker News · danshapiro.com",
+      "channel": "hackernews",
+      "channel_label": "Hacker News AI",
+      "wall_group": "hn_github",
+      "category": "HN 社区热帖",
+      "tier": "T1.5",
+      "tier_label": "T1.5 权威精选",
+      "published_at": "12-12 14:09",
+      "base_heat": 92,
+      "is_headline": false,
+      "related": [
+        {
+          "title": "HN 原帖讨论（200 评论）",
+          "url": "https://news.ycombinator.com/item?id=50863065"
+        }
+      ],
+      "metrics": {
+        "points": 715,
+        "comments": 200
+      },
+      "is_noise": false,
+      "noise_reason": "",
+      "matched_keywords": [],
+      "radar_boost": 0,
+      "radar_score": 97,
+      "channels": [
+        "hackernews"
+      ],
+      "wall_groups": [
+        "hn_github"
+      ],
+      "merged_count": 1,
+      "also_in": []
+    },
+    {
+      "id": "60868e931d03",
+      "title": "A Statement from Cryptography Researchers",
+      "raw_title": "A Statement from Cryptography Researchers",
+      "summary": "Hacker News 热议（552 赞 · 165 条讨论 · 来源 cryptography-letter.ai），由 johnwards 分享。",
+      "source_url": "https://cryptography-letter.ai",
+      "source_name": "Hacker News · cryptography-letter.ai",
+      "channel": "hackernews",
+      "channel_label": "Hacker News AI",
+      "wall_group": "hn_github",
+      "category": "HN 社区热帖",
+      "tier": "T1.5",
+      "tier_label": "T1.5 权威精选",
+      "published_at": "12-11 21:13",
+      "base_heat": 92,
+      "is_headline": false,
+      "related": [
+        {
+          "title": "HN 原帖讨论（165 评论）",
+          "url": "https://news.ycombinator.com/item?id=50852427"
+        }
+      ],
+      "metrics": {
+        "points": 552,
+        "comments": 165
+      },
+      "is_noise": false,
+      "noise_reason": "",
+      "matched_keywords": [],
+      "radar_boost": 0,
+      "radar_score": 97,
+      "channels": [
+        "hackernews"
+      ],
+      "wall_groups": [
+        "hn_github"
+      ],
+      "merged_count": 1,
+      "also_in": []
+    },
+    {
+      "id": "e19eb1c5a5b9",
+      "title": "OpenAI 首款消费级硬件推迟至 2027 年",
+      "raw_title": "OpenAI 首款消费级硬件推迟至 2027 年",
+      "summary": "AIHOT 实时热点第 5 名，由 2 个独立信源同步聚焦（Rohan Paul、IT之家），最新进展 12-13 09:00。",
+      "source_url": "https://aihot.news/items/b4tm38z105x2rlwewtwc04k2s",
+      "source_name": "Rohan Paul、IT之家",
+      "channel": "aihot_hot",
+      "channel_label": "AIHOT 实时热点",
+      "wall_group": "aihot_hot",
+      "category": "热榜 #5",
+      "rank": 5,
+      "tier": "T1",
+      "tier_label": "T1 官方一手",
+      "published_at": "12-13 09:00",
+      "base_heat": 84,
+      "is_headline": false,
+      "related": [],
+      "metrics": {
+        "source_count": 2,
+        "rank": 5
+      },
+      "story_api_url": "https://aihot.news/api/v1/agent/stories/3a02418e-e2da-45d1-a321-70e4b5457bfb",
+      "is_noise": false,
+      "noise_reason": "",
+      "matched_keywords": [],
+      "radar_boost": 0,
+      "radar_score": 94,
+      "channels": [
+        "aihot_hot"
+      ],
+      "wall_groups": [
+        "aihot_hot"
+      ],
+      "merged_count": 1,
+      "also_in": []
+    },
+    {
+      "id": "ec0539e63f59",
+      "title": "higress-group/higress（10.0k★ · Go）",
+      "raw_title": "higress-group/higress",
+      "summary": "🤖 AI Gateway | AI Native API Gateway（近期更新 2026-12-10 · 1431 Forks · 标签: ai-gateway, ai-native, api-gateway, cloud-native）",
+      "source_url": "https://github.com/higress-group/higress",
+      "source_name": "GitHub 重点追踪",
+      "channel": "github",
+      "channel_label": "GitHub 开源趋势",
+      "wall_group": "hn_github",
+      "category": "开源项目",
+      "tier": "T1",
+      "tier_label": "T1 官方一手",
+      "published_at": "2026-12-10",
+      "base_heat": 64,
+      "is_headline": false,
+      "related": [],
+      "metrics": {
+        "stars": 9954,
+        "forks": 1431,
+        "language": "Go",
+        "curated": true
+      },
+      "is_noise": false,
+      "noise_reason": "",
+      "matched_keywords": [
+        "AI网关",
+        "开源"
+      ],
+      "radar_boost": 20,
+      "radar_score": 94,
+      "channels": [
+        "github"
+      ],
+      "wall_groups": [
+        "hn_github"
+      ],
+      "merged_count": 1,
+      "also_in": []
+    },
+    {
+      "id": "ff0d7585caa7",
+      "title": "trycua/cua（35.6k★ · Rust）",
+      "raw_title": "trycua/cua",
+      "summary": "Scale computer-use 2.0 with open-source drivers, cross-OS sandboxes, and benchmarks for training, evaluation, and data generation.（近期更新 2026-12-13 · 2664 Forks · 标签: agent, ai-agent, apple, computer-use）",
+      "source_url": "https://github.com/trycua/cua",
+      "source_name": "GitHub AI 趋势",
+      "channel": "github",
+      "channel_label": "GitHub 开源趋势",
+      "wall_group": "hn_github",
+      "category": "开源项目",
+      "tier": "T1.5",
+      "tier_label": "T1.5 权威精选",
+      "published_at": "2026-12-13",
+      "base_heat": 68,
+      "is_headline": false,
+      "related": [],
+      "metrics": {
+        "stars": 35587,
+        "forks": 2664,
+        "language": "Rust",
+        "curated": false
+      },
+      "is_noise": false,
+      "noise_reason": "",
+      "matched_keywords": [
+        "Agent",
+        "开源"
+      ],
+      "radar_boost": 20,
+      "radar_score": 93,
+      "channels": [
+        "github"
+      ],
+      "wall_groups": [
+        "hn_github"
+      ],
+      "merged_count": 1,
+      "also_in": []
+    },
+    {
+      "id": "0a82445e7b86",
+      "title": "OpenAI 第四季度营收未达内部目标",
+      "raw_title": "OpenAI 第四季度营收未达内部目标",
+      "summary": "AIHOT 实时热点第 7 名，由 3 个独立信源同步聚焦（TechCrunch：AI、IT之家），最新进展 12-13 01:27。",
+      "source_url": "https://aihot.news/items/ba11d27bcgmgsm9xksm1x4zhm",
+      "source_name": "TechCrunch：AI、IT之家",
+      "channel": "aihot_hot",
+      "channel_label": "AIHOT 实时热点",
+      "wall_group": "aihot_hot",
+      "category": "热榜 #7",
+      "rank": 7,
+      "tier": "T1",
+      "tier_label": "T1 官方一手",
+      "published_at": "12-13 01:27",
+      "base_heat": 78,
+      "is_headline": false,
+      "related": [],
+      "metrics": {
+        "source_count": 3,
+        "rank": 7
+      },
+      "story_api_url": "https://aihot.news/api/v1/agent/stories/35ccf47c-0618-48fd-98a5-143cf9655609",
+      "is_noise": false,
+      "noise_reason": "",
+      "matched_keywords": [],
+      "radar_boost": 0,
+      "radar_score": 88,
+      "channels": [
+        "aihot_hot"
+      ],
+      "wall_groups": [
+        "aihot_hot"
+      ],
+      "merged_count": 1,
+      "also_in": []
+    },
+    {
+      "id": "f6f8b43065d4",
+      "title": "leon-ai/leon（17.8k★ · TypeScript）",
+      "raw_title": "leon-ai/leon",
+      "summary": "🧠 Leon is your open-source personal assistant.（近期更新 2026-12-13 · 1500 Forks · 标签: ai, ai-agent, ai-assistant, artificial-intelligence）",
+      "source_url": "https://github.com/leon-ai/leon",
+      "source_name": "GitHub AI 趋势",
+      "channel": "github",
+      "channel_label": "GitHub 开源趋势",
+      "wall_group": "hn_github",
+      "category": "开源项目",
+      "tier": "T1.5",
+      "tier_label": "T1.5 权威精选",
+      "published_at": "2026-12-13",
+      "base_heat": 60,
+      "is_headline": false,
+      "related": [],
+      "metrics": {
+        "stars": 17777,
+        "forks": 1500,
+        "language": "TypeScript",
+        "curated": false
+      },
+      "is_noise": false,
+      "noise_reason": "",
+      "matched_keywords": [
+        "Agent",
+        "开源"
+      ],
+      "radar_boost": 20,
+      "radar_score": 85,
+      "channels": [
+        "github"
+      ],
+      "wall_groups": [
+        "hn_github"
+      ],
+      "merged_count": 1,
+      "also_in": []
+    },
+    {
+      "id": "44073e8db9d4",
+      "title": "软件正变得可弃，品味成护城河",
+      "raw_title": "软件正变得可弃，品味成护城河",
+      "summary": "AIHOT 实时热点第 9 名，由 1 个独立信源同步聚焦（Greg Brockman），最新进展 12-12 17:42。",
+      "source_url": "https://aihot.news/items/ht896by1l0tsgi5wc3x6xniwn",
+      "source_name": "Greg Brockman",
+      "channel": "aihot_hot",
+      "channel_label": "AIHOT 实时热点",
+      "wall_group": "aihot_hot",
+      "category": "热榜 #9",
+      "rank": 9,
+      "tier": "T1",
+      "tier_label": "T1 官方一手",
+      "published_at": "12-12 17:42",
+      "base_heat": 72,
+      "is_headline": false,
+      "related": [],
+      "metrics": {
+        "source_count": 1,
+        "rank": 9
+      },
+      "story_api_url": "https://aihot.news/api/v1/agent/stories/5f995a42-c6ff-438f-95b3-b3a92f9c7f94",
+      "is_noise": false,
+      "noise_reason": "",
+      "matched_keywords": [],
+      "radar_boost": 0,
+      "radar_score": 82,
+      "channels": [
+        "aihot_hot"
+      ],
+      "wall_groups": [
+        "aihot_hot"
+      ],
+      "merged_count": 1,
+      "also_in": []
+    },
+    {
+      "id": "6cd64808f32f",
+      "title": "KKKKhazix/AIHOT（12.1k★ · TypeScript）",
+      "raw_title": "KKKKhazix/AIHOT",
+      "summary": "一个自己找热点、自己写日报的网站框架。把信源和精选标准换成你的，它就是你的行业热点站。（近期更新 2026-12-12 · 2778 Forks · 标签: ai, chinese, content-curation, daily-digest）",
+      "source_url": "https://github.com/KKKKhazix/AIHOT",
+      "source_name": "GitHub 重点追踪",
+      "channel": "github",
+      "channel_label": "GitHub 开源趋势",
+      "wall_group": "hn_github",
+      "category": "开源项目",
+      "tier": "T1.5",
+      "tier_label": "T1.5 权威精选",
+      "published_at": "2026-12-12",
+      "base_heat": 65,
+      "is_headline": false,
+      "related": [],
+      "metrics": {
+        "stars": 12110,
+        "forks": 2778,
+        "language": "TypeScript",
+        "curated": true
+      },
+      "is_noise": false,
+      "noise_reason": "",
+      "matched_keywords": [
+        "开源"
+      ],
+      "radar_boost": 10,
+      "radar_score": 80,
+      "channels": [
+        "github"
+      ],
+      "wall_groups": [
+        "hn_github"
+      ],
+      "merged_count": 1,
+      "also_in": []
+    },
+    {
+      "id": "d46979a1fa43",
+      "title": "OpenAI公布ChatGPT单次查询水电消耗估算",
+      "raw_title": "OpenAI公布ChatGPT单次查询水电消耗估算",
+      "summary": "AIHOT 实时热点第 10 名，由 3 个独立信源同步聚焦（The Verge：AI、Rohan Paul、The Decoder：AI News），最新进展 12-13 01:24。",
+      "source_url": "https://aihot.news/items/tjukcpsv6j7yvmdeggqszfife",
+      "source_name": "The Verge：AI、Rohan Paul、The Decoder：AI News",
+      "channel": "aihot_hot",
+      "channel_label": "AIHOT 实时热点",
+      "wall_group": "aihot_hot",
+      "category": "热榜 #10",
+      "rank": 10,
+      "tier": "T1",
+      "tier_label": "T1 官方一手",
+      "published_at": "12-13 01:24",
+      "base_heat": 69,
+      "is_headline": false,
+      "related": [],
+      "metrics": {
+        "source_count": 3,
+        "rank": 10
+      },
+      "story_api_url": "https://aihot.news/api/v1/agent/stories/fd9f7fd8-76e8-44f4-bd72-29ae96b561e7",
+      "is_noise": false,
+      "noise_reason": "",
+      "matched_keywords": [],
+      "radar_boost": 0,
+      "radar_score": 79,
+      "channels": [
+        "aihot_hot"
+      ],
+      "wall_groups": [
+        "aihot_hot"
+      ],
+      "merged_count": 1,
+      "also_in": []
+    },
+    {
+      "id": "fdc71bb4ba52",
+      "title": "KnockOutEZ/wigolo（5.6k★ · TypeScript）",
+      "raw_title": "KnockOutEZ/wigolo",
+      "summary": "The go-to web for your AI coding agent — local-first search, fetch, crawl & research over MCP. No API keys, no cloud, $0/query. Public beta.（近期更新 2026-12-13 · 484 Forks · 标签: agent, ai, ai-agent, claude）",
+      "source_url": "https://github.com/KnockOutEZ/wigolo",
+      "source_name": "GitHub AI 趋势",
+      "channel": "github",
+      "channel_label": "GitHub 开源趋势",
+      "wall_group": "hn_github",
+      "category": "开源项目",
+      "tier": "T2",
+      "tier_label": "T2 社区热点",
+      "published_at": "2026-12-13",
+      "base_heat": 54,
+      "is_headline": false,
+      "related": [],
+      "metrics": {
+        "stars": 5609,
+        "forks": 484,
+        "language": "TypeScript",
+        "curated": false
+      },
+      "is_noise": false,
+      "noise_reason": "",
+      "matched_keywords": [
+        "Agent",
+        "Claude",
+        "开源",
+        "MCP"
+      ],
+      "radar_boost": 24,
+      "radar_score": 78,
+      "channels": [
+        "github"
+      ],
+      "wall_groups": [
+        "hn_github"
+      ],
+      "merged_count": 1,
+      "also_in": []
+    },
+    {
+      "id": "23d693cebbeb",
+      "title": "kirodotdev/KiroCrew（5.3k★ · Python）",
+      "raw_title": "kirodotdev/KiroCrew",
+      "summary": "A persistent workspace for development work that self-improves and continues beyond one session.（近期更新 2026-12-13 · 1195 Forks · 标签: agent, agentic-ai, agents, ai-agent）",
+      "source_url": "https://github.com/kirodotdev/KiroCrew",
+      "source_name": "GitHub AI 趋势",
+      "channel": "github",
+      "channel_label": "GitHub 开源趋势",
+      "wall_group": "hn_github",
+      "category": "开源项目",
+      "tier": "T2",
+      "tier_label": "T2 社区热点",
+      "published_at": "2026-12-13",
+      "base_heat": 54,
+      "is_headline": false,
+      "related": [],
+      "metrics": {
+        "stars": 5335,
+        "forks": 1195,
+        "language": "Python",
+        "curated": false
+      },
+      "is_noise": false,
+      "noise_reason": "",
+      "matched_keywords": [
+        "Agent",
+        "开源"
+      ],
+      "radar_boost": 20,
+      "radar_score": 74,
+      "channels": [
+        "github"
+      ],
+      "wall_groups": [
+        "hn_github"
+      ],
+      "merged_count": 1,
+      "also_in": []
+    },
+    {
+      "id": "4cc7e654acff",
+      "title": "OpenAI 高管演示 GPT-6.3 Astra 可按时间要求调整回答节奏",
+      "raw_title": "OpenAI 高管演示 GPT-6.3 Astra 可按时间要求调整回答节奏",
+      "summary": "快讯速递（12-12 16:32 · IT之家），点击原文查看详情。",
+      "source_url": "https://aihot.news/items/poebb6bm0hcue3hgggn2th2b8",
+      "source_name": "IT之家",
+      "channel": "aihot_daily",
+      "channel_label": "AIHOT 今日精选",
+      "wall_group": "aihot_daily",
+      "category": "快讯",
+      "tier": "T1",
+      "tier_label": "T1 官方一手",
+      "published_at": "12-12 16:32",
+      "base_heat": 62,
+      "is_headline": false,
+      "related": [],
+      "metrics": {
+        "source_count": 1
+      },
+      "is_noise": false,
+      "noise_reason": "",
+      "matched_keywords": [],
+      "radar_boost": 0,
+      "radar_score": 72,
+      "channels": [
+        "aihot_daily"
+      ],
+      "wall_groups": [
+        "aihot_daily"
+      ],
+      "merged_count": 1,
+      "also_in": []
+    },
+    {
+      "id": "f39f24ca3fab",
+      "title": "Algebraic Independence of Odd Zeta Values [pdf]",
+      "raw_title": "Algebraic Independence of Odd Zeta Values [pdf]",
+      "summary": "Hacker News 热议（56 赞 · 18 条讨论 · 来源 github.com），由 scuppernong 分享。",
+      "source_url": "https://github.com/openai/math/blob/main/preprints/Algebraic-independence-of-odd-zeta-values-December-11-2026/paper.pdf",
+      "source_name": "Hacker News · github.com",
+      "channel": "hackernews",
+      "channel_label": "Hacker News AI",
+      "wall_group": "hn_github",
+      "category": "HN 社区热帖",
+      "tier": "T2",
+      "tier_label": "T2 社区热点",
+      "published_at": "12-13 06:26",
+      "base_heat": 51,
+      "is_headline": false,
+      "related": [
+        {
+          "title": "HN 原帖讨论（18 评论）",
+          "url": "https://news.ycombinator.com/item?id=50870425"
+        }
+      ],
+      "metrics": {
+        "points": 56,
+        "comments": 18
+      },
+      "is_noise": false,
+      "noise_reason": "",
+      "matched_keywords": [
+        "开源"
+      ],
+      "radar_boost": 10,
+      "radar_score": 61,
+      "channels": [
+        "hackernews"
+      ],
+      "wall_groups": [
+        "hn_github"
+      ],
+      "merged_count": 1,
+      "also_in": []
+    },
+    {
+      "id": "a69c28826152",
+      "title": "OpenAI 官方动态（X/Twitter）",
+      "raw_title": "https://x.com/OpenAI/status/2131466959531442389?a=YeSr2t86SCoYYs1Q-3M&s=20",
+      "source_url": "https://aihot.news/items/ds20e77g90x1qy6extieyq8ek",
+      "source_name": "Arena",
+      "channel": "aihot_daily",
+      "channel_label": "AIHOT 今日精选",
+      "wall_group": "aihot_daily",
+      "category": "模型发布/更新",
+      "tier": "T1",
+      "tier_label": "T1 官方一手",
+      "published_at": "2026-12-13",
+      "base_heat": 84,
+      "is_headline": false,
+      "related": [],
+      "metrics": {
+        "source_count": 1
+      },
+      "summary_is_placeholder": true,
+      "summary": "AIHOT「模型发布/更新」栏目收录动态，点击原文查看完整上下文。",
+      "is_noise": true,
+      "noise_reason": "仅含裸链接无摘要",
+      "matched_keywords": [],
+      "radar_boost": 0,
+      "radar_score": 64,
+      "channels": [
+        "aihot_daily"
+      ],
+      "wall_groups": [
+        "aihot_daily"
+      ],
+      "merged_count": 1,
+      "also_in": []
+    },
+    {
+      "id": "43bd5a2a70a9",
+      "title": "SciFi Book Awards Browser",
+      "raw_title": "SciFi Book Awards Browser",
+      "summary": "Hacker News 热议（5 赞 · 1 条讨论 · 来源 claude.ai），由 ericrosedev 分享。",
+      "source_url": "https://claude.ai/artifact/LFheRdvYsk5K48BocLPCSb#grid",
+      "source_name": "Hacker News · claude.ai",
+      "channel": "hackernews",
+      "channel_label": "Hacker News AI",
+      "wall_group": "hn_github",
+      "category": "HN 社区热帖",
+      "tier": "T2",
+      "tier_label": "T2 社区热点",
+      "published_at": "12-13 12:48",
+      "base_heat": 45,
+      "is_headline": false,
+      "related": [
+        {
+          "title": "HN 原帖讨论（1 评论）",
+          "url": "https://news.ycombinator.com/item?id=50872955"
+        }
+      ],
+      "metrics": {
+        "points": 5,
+        "comments": 1
+      },
+      "is_noise": true,
+      "noise_reason": "社区早期低热帖",
+      "matched_keywords": [
+        "Claude"
+      ],
+      "radar_boost": 10,
+      "radar_score": 25,
+      "channels": [
+        "hackernews"
+      ],
+      "wall_groups": [
+        "hn_github"
+      ],
+      "merged_count": 1,
+      "also_in": []
+    }
+  ],
+  "wall": {
+    "aihot_daily": [
+      {
+        "id": "a69c28826152",
+        "title": "OpenAI 官方动态（X/Twitter）",
+        "raw_title": "https://x.com/OpenAI/status/2131466959531442389?a=YeSr2t86SCoYYs1Q-3M&s=20",
+        "source_url": "https://aihot.news/items/ds20e77g90x1qy6extieyq8ek",
+        "source_name": "Arena",
+        "channel": "aihot_daily",
+        "channel_label": "AIHOT 今日精选",
+        "wall_group": "aihot_daily",
+        "category": "模型发布/更新",
+        "tier": "T1",
+        "tier_label": "T1 官方一手",
+        "published_at": "2026-12-13",
+        "base_heat": 84,
+        "is_headline": false,
+        "related": [],
+        "metrics": {
+          "source_count": 1
+        },
+        "summary_is_placeholder": true,
+        "summary": "AIHOT「模型发布/更新」栏目收录动态，点击原文查看完整上下文。",
+        "is_noise": true,
+        "noise_reason": "仅含裸链接无摘要",
+        "matched_keywords": [],
+        "radar_boost": 0,
+        "radar_score": 64
+      },
+      {
+        "id": "eb45f5a6c458",
+        "title": "Anthropic 的 Ado Kukic 演示 Claude Code 新增 Learn by Doing 输出风格",
+        "raw_title": "Anthropic 的 Ado Kukic 演示 Claude Code 新增 Learn by Doing 输出风格",
+        "source_url": "https://aihot.news/items/rzr09pozfe2kkttrojcrtdb2s",
+        "source_name": "Ado Kukic",
+        "channel": "aihot_daily",
+        "channel_label": "AIHOT 今日精选",
+        "wall_group": "aihot_daily",
+        "category": "产品发布/更新",
+        "tier": "T1",
+        "tier_label": "T1 官方一手",
+        "published_at": "2026-12-13",
+        "base_heat": 84,
+        "is_headline": false,
+        "related": [],
+        "metrics": {
+          "source_count": 1
+        },
+        "summary_is_placeholder": false,
+        "summary": "Anthropic 开发者关系的 Ado Kukic 演示 Claude Code 的 Learn by Doing 输出风格：Claude 给出含 Context、Your Task 和 Guidance 的提示后暂停，等你写完代码并确认，它会先点评一条见解再继续。开启方式为在 v2.1.269 及以上版本运行 /output-style learning。",
+        "is_noise": false,
+        "noise_reason": "",
+        "matched_keywords": [
+          "Claude"
+        ],
+        "radar_boost": 10,
+        "radar_score": 99
+      },
+      {
+        "id": "f2fbf011d13a",
+        "title": "OpenAI 11月营收目标大面积未达成，增长明显放缓",
+        "raw_title": "OpenAI 11月营收目标大面积未达成，增长明显放缓",
+        "source_url": "https://aihot.news/items/ad7qr5798pxasn5gcbisi2a6z",
+        "source_name": "TechCrunch：AI",
+        "channel": "aihot_daily",
+        "channel_label": "AIHOT 今日精选",
+        "wall_group": "aihot_daily",
+        "category": "行业动态",
+        "tier": "T1",
+        "tier_label": "T1 官方一手",
+        "published_at": "2026-12-13",
+        "base_heat": 88,
+        "is_headline": true,
+        "related": [
+          {
+            "title": "OpenAI 11 月几乎全部季度目标未达成，仍瞄准 2027 上半年 IPO",
+            "url": "https://aihot.news/items/s3crmz1h2bqzw4d6nhhozwn8b"
+          }
+        ],
+        "metrics": {
+          "source_count": 4
+        },
+        "summary_is_placeholder": false,
+        "summary": "据《华尔街日报》报道，OpenAI 11月多数营收目标未达成，企业产品销售额差 42%，企业客户销售环比仅增 1%，消费者业务增 6%，年化营收约 500 亿美元。放缓可能原因是年内降价和 GPT 6.2 反响平平，公司希望刚发布的 6.3 Astra 能扭转局面。",
+        "is_noise": false,
+        "noise_reason": "",
+        "matched_keywords": [
+          "政企"
+        ],
+        "radar_boost": 10,
+        "radar_score": 99
+      },
+      {
+        "id": "538a2f57380e",
+        "title": "PostHog 披露遭链式攻击事件，329 个第三方 AI 提供商密钥泄露",
+        "raw_title": "PostHog 披露遭链式攻击事件，329 个第三方 AI 提供商密钥泄露",
+        "source_url": "https://aihot.news/items/f3sc75a437naq0c3l7o6bdwh2",
+        "source_name": "Hacker News：AI 热帖",
+        "channel": "aihot_daily",
+        "channel_label": "AIHOT 今日精选",
+        "wall_group": "aihot_daily",
+        "category": "行业动态",
+        "tier": "T1.5",
+        "tier_label": "T1.5 权威精选",
+        "published_at": "2026-12-13",
+        "base_heat": 80,
+        "is_headline": false,
+        "related": [],
+        "metrics": {
+          "source_count": 1
+        },
+        "summary_is_placeholder": false,
+        "summary": "PostHog 安全团队披露，12 月 6 日至 8 日攻击者利用 MCP 服务器漏洞、SQL 注入和权限校验缺陷链式入侵其内部系统，目标是 OpenAI、Anthropic、Google 等提供商的 AI 推理密钥，共窃取 329 个密钥并查看 321 名客户的姓名和邮箱，影响不足 0.5% 的使用组织。",
+        "is_noise": false,
+        "noise_reason": "",
+        "matched_keywords": [
+          "Claude",
+          "MCP"
+        ],
+        "radar_boost": 20,
+        "radar_score": 99
+      },
+      {
+        "id": "199e6b7d1d70",
+        "title": "作者为 GPT-6.3 Astra 持久模式手搓自我打分提示语",
+        "raw_title": "作者为 GPT-6.3 Astra 持久模式手搓自我打分提示语",
+        "source_url": "https://aihot.news/items/l838nwkh4c0nd0x9o15ws8vl4",
+        "source_name": "卡尔的 AI 沃茨",
+        "channel": "aihot_daily",
+        "channel_label": "AIHOT 今日精选",
+        "wall_group": "aihot_daily",
+        "category": "技巧与观点",
+        "tier": "T1.5",
+        "tier_label": "T1.5 权威精选",
+        "published_at": "2026-12-13",
+        "base_heat": 84,
+        "is_headline": false,
+        "related": [],
+        "metrics": {
+          "source_count": 1
+        },
+        "summary_is_placeholder": false,
+        "summary": "作者为 GPT-6.3 Astra Persistent Mode（持久模式）编写了一个新提示语，加入执行过程中自我打分和自我修正的逻辑。提示词要求模型开工前复述理解并确认红线、及格线和止损线，之后进入自我打回循环，逐项核查未通过就改到通过，最终按成品、自检证据和待人工复核事项三部分交卷。",
+        "is_noise": false,
+        "noise_reason": "",
+        "matched_keywords": [],
+        "radar_boost": 0,
+        "radar_score": 89
+      },
+      {
+        "id": "4cc7e654acff",
+        "title": "OpenAI 高管演示 GPT-6.3 Astra 可按时间要求调整回答节奏",
+        "raw_title": "OpenAI 高管演示 GPT-6.3 Astra 可按时间要求调整回答节奏",
+        "summary": "快讯速递（12-12 16:32 · IT之家），点击原文查看详情。",
+        "source_url": "https://aihot.news/items/poebb6bm0hcue3hgggn2th2b8",
+        "source_name": "IT之家",
+        "channel": "aihot_daily",
+        "channel_label": "AIHOT 今日精选",
+        "wall_group": "aihot_daily",
+        "category": "快讯",
+        "tier": "T1",
+        "tier_label": "T1 官方一手",
+        "published_at": "12-12 16:32",
+        "base_heat": 62,
+        "is_headline": false,
+        "related": [],
+        "metrics": {
+          "source_count": 1
+        },
+        "is_noise": false,
+        "noise_reason": "",
+        "matched_keywords": [],
+        "radar_boost": 0,
+        "radar_score": 72
+      }
+    ],
+    "aihot_hot": [
+      {
+        "id": "9c926249f9f9",
+        "title": "OpenAI 发布 GPT-6.3 Astra，付费套餐用量提升 3 倍",
+        "raw_title": "OpenAI 发布 GPT-6.3 Astra，付费套餐用量提升 3 倍",
+        "summary": "AIHOT 实时热点第 1 名，由 14 个独立信源同步聚焦（MarkTechPost、IT之家），最新进展 12-13 11:17。",
+        "source_url": "https://aihot.news/items/mz54uur4c8h4i2f5qi6j6zn5d",
+        "source_name": "MarkTechPost、IT之家",
+        "channel": "aihot_hot",
+        "channel_label": "AIHOT 实时热点",
+        "wall_group": "aihot_hot",
+        "category": "热榜 #1",
+        "rank": 1,
+        "tier": "T1",
+        "tier_label": "T1 官方一手",
+        "published_at": "12-13 11:17",
+        "base_heat": 96,
+        "is_headline": true,
+        "related": [],
+        "metrics": {
+          "source_count": 14,
+          "rank": 1
+        },
+        "story_api_url": "https://aihot.news/api/v1/agent/stories/efef26d9-76ad-48e2-970d-ed4dd1b520d2",
+        "is_noise": false,
+        "noise_reason": "",
+        "matched_keywords": [],
+        "radar_boost": 0,
+        "radar_score": 99
+      },
+      {
+        "id": "eeb091d31168",
+        "title": "OpenAI 称内部模型解决多个数学难题",
+        "raw_title": "OpenAI 称内部模型解决多个数学难题",
+        "summary": "AIHOT 实时热点第 2 名，由 1 个独立信源同步聚焦（IT之家），最新进展 12-13 07:08。",
+        "source_url": "https://aihot.news/items/os0s391v220zpa3tcnvsdus23",
+        "source_name": "IT之家",
+        "channel": "aihot_hot",
+        "channel_label": "AIHOT 实时热点",
+        "wall_group": "aihot_hot",
+        "category": "热榜 #2",
+        "rank": 2,
+        "tier": "T1",
+        "tier_label": "T1 官方一手",
+        "published_at": "12-13 07:08",
+        "base_heat": 93,
+        "is_headline": false,
+        "related": [],
+        "metrics": {
+          "source_count": 1,
+          "rank": 2
+        },
+        "story_api_url": "https://aihot.news/api/v1/agent/stories/306ee482-e54c-4938-b0b1-0506a87580d8",
+        "is_noise": false,
+        "noise_reason": "",
+        "matched_keywords": [],
+        "radar_boost": 0,
+        "radar_score": 99
+      },
+      {
+        "id": "d8ecc047e1cb",
+        "title": "OpenAI 为 Codex 与 API 推出持久模式",
+        "raw_title": "OpenAI 为 Codex 与 API 推出持久模式",
+        "summary": "AIHOT 实时热点第 3 名，由 4 个独立信源同步聚焦（IT之家），最新进展 12-13 08:22。",
+        "source_url": "https://aihot.news/items/ijrofyu8r934qmeocy5r371aq",
+        "source_name": "IT之家",
+        "channel": "aihot_hot",
+        "channel_label": "AIHOT 实时热点",
+        "wall_group": "aihot_hot",
+        "category": "热榜 #3",
+        "rank": 3,
+        "tier": "T1",
+        "tier_label": "T1 官方一手",
+        "published_at": "12-13 08:22",
+        "base_heat": 90,
+        "is_headline": false,
+        "related": [],
+        "metrics": {
+          "source_count": 4,
+          "rank": 3
+        },
+        "story_api_url": "https://aihot.news/api/v1/agent/stories/040b5471-9087-45d7-8935-02cf17058a48",
+        "is_noise": false,
+        "noise_reason": "",
+        "matched_keywords": [
+          "Agent"
+        ],
+        "radar_boost": 10,
+        "radar_score": 99
+      },
+      {
+        "id": "d579c7d4e0a9",
+        "title": "OpenAI发布GPT-6.3 Astra旗舰模型",
+        "raw_title": "OpenAI发布GPT-6.3 Astra旗舰模型",
+        "summary": "AIHOT 实时热点第 4 名，由 2 个独立信源同步聚焦（OpenAI Developers、indigo），最新进展 12-12 07:50。",
+        "source_url": "https://aihot.news/items/qyyrsr3luxlp9j6tgunrqtpph",
+        "source_name": "OpenAI Developers、indigo",
+        "channel": "aihot_hot",
+        "channel_label": "AIHOT 实时热点",
+        "wall_group": "aihot_hot",
+        "category": "热榜 #4",
+        "rank": 4,
+        "tier": "T1",
+        "tier_label": "T1 官方一手",
+        "published_at": "12-12 07:50",
+        "base_heat": 87,
+        "is_headline": false,
+        "related": [],
+        "metrics": {
+          "source_count": 2,
+          "rank": 4
+        },
+        "story_api_url": "https://aihot.news/api/v1/agent/stories/3137e9e9-d273-43bc-989d-504a03c7abb7",
+        "is_noise": false,
+        "noise_reason": "",
+        "matched_keywords": [],
+        "radar_boost": 0,
+        "radar_score": 97
+      },
+      {
+        "id": "e19eb1c5a5b9",
+        "title": "OpenAI 首款消费级硬件推迟至 2027 年",
+        "raw_title": "OpenAI 首款消费级硬件推迟至 2027 年",
+        "summary": "AIHOT 实时热点第 5 名，由 2 个独立信源同步聚焦（Rohan Paul、IT之家），最新进展 12-13 09:00。",
+        "source_url": "https://aihot.news/items/b4tm38z105x2rlwewtwc04k2s",
+        "source_name": "Rohan Paul、IT之家",
+        "channel": "aihot_hot",
+        "channel_label": "AIHOT 实时热点",
+        "wall_group": "aihot_hot",
+        "category": "热榜 #5",
+        "rank": 5,
+        "tier": "T1",
+        "tier_label": "T1 官方一手",
+        "published_at": "12-13 09:00",
+        "base_heat": 84,
+        "is_headline": false,
+        "related": [],
+        "metrics": {
+          "source_count": 2,
+          "rank": 5
+        },
+        "story_api_url": "https://aihot.news/api/v1/agent/stories/3a02418e-e2da-45d1-a321-70e4b5457bfb",
+        "is_noise": false,
+        "noise_reason": "",
+        "matched_keywords": [],
+        "radar_boost": 0,
+        "radar_score": 94
+      },
+      {
+        "id": "3758bc2f7328",
+        "title": "Anthropic 联创夫妇向近 2000 万美国儿童赠股",
+        "raw_title": "Anthropic 联创夫妇向近 2000 万美国儿童赠股",
+        "summary": "AIHOT 实时热点第 6 名，由 2 个独立信源同步聚焦（IT之家），最新进展 12-12 09:30。",
+        "source_url": "https://aihot.news/items/fhsy0bk5ooeglrqtr6kjv0k43",
+        "source_name": "IT之家",
+        "channel": "aihot_hot",
+        "channel_label": "AIHOT 实时热点",
+        "wall_group": "aihot_hot",
+        "category": "热榜 #6",
+        "rank": 6,
+        "tier": "T1",
+        "tier_label": "T1 官方一手",
+        "published_at": "12-12 09:30",
+        "base_heat": 81,
+        "is_headline": false,
+        "related": [],
+        "metrics": {
+          "source_count": 2,
+          "rank": 6
+        },
+        "story_api_url": "https://aihot.news/api/v1/agent/stories/290719e6-e4be-43b9-a355-fff1e957bf5b",
+        "is_noise": false,
+        "noise_reason": "",
+        "matched_keywords": [
+          "Claude"
+        ],
+        "radar_boost": 10,
+        "radar_score": 99
+      },
+      {
+        "id": "0a82445e7b86",
+        "title": "OpenAI 第四季度营收未达内部目标",
+        "raw_title": "OpenAI 第四季度营收未达内部目标",
+        "summary": "AIHOT 实时热点第 7 名，由 3 个独立信源同步聚焦（TechCrunch：AI、IT之家），最新进展 12-13 01:27。",
+        "source_url": "https://aihot.news/items/ba11d27bcgmgsm9xksm1x4zhm",
+        "source_name": "TechCrunch：AI、IT之家",
+        "channel": "aihot_hot",
+        "channel_label": "AIHOT 实时热点",
+        "wall_group": "aihot_hot",
+        "category": "热榜 #7",
+        "rank": 7,
+        "tier": "T1",
+        "tier_label": "T1 官方一手",
+        "published_at": "12-13 01:27",
+        "base_heat": 78,
+        "is_headline": false,
+        "related": [],
+        "metrics": {
+          "source_count": 3,
+          "rank": 7
+        },
+        "story_api_url": "https://aihot.news/api/v1/agent/stories/35ccf47c-0618-48fd-98a5-143cf9655609",
+        "is_noise": false,
+        "noise_reason": "",
+        "matched_keywords": [],
+        "radar_boost": 0,
+        "radar_score": 88
+      },
+      {
+        "id": "fc60cbfee35e",
+        "title": "Thinking Machines 开源循环模型 Inkling 2 Mini",
+        "raw_title": "Thinking Machines 开源循环模型 Inkling 2 Mini",
+        "summary": "AIHOT 实时热点第 8 名，由 2 个独立信源同步聚焦（MarkTechPost、Thinking Machines），最新进展 12-12 08:56。",
+        "source_url": "https://aihot.news/items/y7nk77dxae51qwi826gpmvbho",
+        "source_name": "MarkTechPost、Thinking Machines",
+        "channel": "aihot_hot",
+        "channel_label": "AIHOT 实时热点",
+        "wall_group": "aihot_hot",
+        "category": "热榜 #8",
+        "rank": 8,
+        "tier": "T1",
+        "tier_label": "T1 官方一手",
+        "published_at": "12-12 08:56",
+        "base_heat": 75,
+        "is_headline": false,
+        "related": [],
+        "metrics": {
+          "source_count": 2,
+          "rank": 8
+        },
+        "story_api_url": "https://aihot.news/api/v1/agent/stories/0cf0f02a-0464-43db-b253-ed1878937b74",
+        "is_noise": false,
+        "noise_reason": "",
+        "matched_keywords": [
+          "开源",
+          "视频"
+        ],
+        "radar_boost": 20,
+        "radar_score": 99
+      },
+      {
+        "id": "44073e8db9d4",
+        "title": "软件正变得可弃，品味成护城河",
+        "raw_title": "软件正变得可弃，品味成护城河",
+        "summary": "AIHOT 实时热点第 9 名，由 1 个独立信源同步聚焦（Greg Brockman），最新进展 12-12 17:42。",
+        "source_url": "https://aihot.news/items/ht896by1l0tsgi5wc3x6xniwn",
+        "source_name": "Greg Brockman",
+        "channel": "aihot_hot",
+        "channel_label": "AIHOT 实时热点",
+        "wall_group": "aihot_hot",
+        "category": "热榜 #9",
+        "rank": 9,
+        "tier": "T1",
+        "tier_label": "T1 官方一手",
+        "published_at": "12-12 17:42",
+        "base_heat": 72,
+        "is_headline": false,
+        "related": [],
+        "metrics": {
+          "source_count": 1,
+          "rank": 9
+        },
+        "story_api_url": "https://aihot.news/api/v1/agent/stories/5f995a42-c6ff-438f-95b3-b3a92f9c7f94",
+        "is_noise": false,
+        "noise_reason": "",
+        "matched_keywords": [],
+        "radar_boost": 0,
+        "radar_score": 82
+      },
+      {
+        "id": "d46979a1fa43",
+        "title": "OpenAI公布ChatGPT单次查询水电消耗估算",
+        "raw_title": "OpenAI公布ChatGPT单次查询水电消耗估算",
+        "summary": "AIHOT 实时热点第 10 名，由 3 个独立信源同步聚焦（The Verge：AI、Rohan Paul、The Decoder：AI News），最新进展 12-13 01:24。",
+        "source_url": "https://aihot.news/items/tjukcpsv6j7yvmdeggqszfife",
+        "source_name": "The Verge：AI、Rohan Paul、The Decoder：AI News",
+        "channel": "aihot_hot",
+        "channel_label": "AIHOT 实时热点",
+        "wall_group": "aihot_hot",
+        "category": "热榜 #10",
+        "rank": 10,
+        "tier": "T1",
+        "tier_label": "T1 官方一手",
+        "published_at": "12-13 01:24",
+        "base_heat": 69,
+        "is_headline": false,
+        "related": [],
+        "metrics": {
+          "source_count": 3,
+          "rank": 10
+        },
+        "story_api_url": "https://aihot.news/api/v1/agent/stories/fd9f7fd8-76e8-44f4-bd72-29ae96b561e7",
+        "is_noise": false,
+        "noise_reason": "",
+        "matched_keywords": [],
+        "radar_boost": 0,
+        "radar_score": 79
+      }
+    ],
+    "hn_github": [
+      {
+        "id": "d6066f829630",
+        "title": "GPT-6.3 Astra",
+        "raw_title": "GPT-6.3 Astra",
+        "summary": "Hacker News 热议（1721 赞 · 972 条讨论 · 来源 openai.com），由 sfkgtbor 分享。",
+        "source_url": "https://openai.com/index/introducing-gpt-6-3-astra/",
+        "source_name": "Hacker News · openai.com",
+        "channel": "hackernews",
+        "channel_label": "Hacker News AI",
+        "wall_group": "hn_github",
+        "category": "HN 社区热帖",
+        "tier": "T1",
+        "tier_label": "T1 官方一手",
+        "published_at": "12-12 02:57",
+        "base_heat": 92,
+        "is_headline": false,
+        "related": [
+          {
+            "title": "HN 原帖讨论（972 评论）",
+            "url": "https://news.ycombinator.com/item?id=50857431"
+          }
+        ],
+        "metrics": {
+          "points": 1721,
+          "comments": 972
+        },
+        "is_noise": false,
+        "noise_reason": "",
+        "matched_keywords": [],
+        "radar_boost": 0,
+        "radar_score": 99
+      },
+      {
+        "id": "01fb8e5d9544",
+        "title": "The abc conjecture [pdf]",
+        "raw_title": "The abc conjecture [pdf]",
+        "summary": "Hacker News 热议（526 赞 · 495 条讨论 · 来源 github.com），由 asdfologist 分享。",
+        "source_url": "https://github.com/openai/math/blob/main/preprints/The-abc-conjecture-December-11-2026/paper.pdf",
+        "source_name": "Hacker News · github.com",
+        "channel": "hackernews",
+        "channel_label": "Hacker News AI",
+        "wall_group": "hn_github",
+        "category": "HN 社区热帖",
+        "tier": "T1.5",
+        "tier_label": "T1.5 权威精选",
+        "published_at": "12-13 02:11",
+        "base_heat": 92,
+        "is_headline": false,
+        "related": [
+          {
+            "title": "HN 原帖讨论（495 评论）",
+            "url": "https://news.ycombinator.com/item?id=50867875"
+          }
+        ],
+        "metrics": {
+          "points": 526,
+          "comments": 495
+        },
+        "is_noise": false,
+        "noise_reason": "",
+        "matched_keywords": [
+          "开源"
+        ],
+        "radar_boost": 10,
+        "radar_score": 99
+      },
+      {
+        "id": "7237dc557502",
+        "title": "OpenAI's proof of the Extended Riemann Hypothesis passes lean checks",
+        "raw_title": "OpenAI's proof of the Extended Riemann Hypothesis passes lean checks",
+        "summary": "Hacker News 热议（289 赞 · 149 条讨论 · 来源 math.mit.edu），由 pelican0 分享。",
+        "source_url": "https://math.mit.edu/~drew/erh/",
+        "source_name": "Hacker News · math.mit.edu",
+        "channel": "hackernews",
+        "channel_label": "Hacker News AI",
+        "wall_group": "hn_github",
+        "category": "HN 社区热帖",
+        "tier": "T1",
+        "tier_label": "T1 官方一手",
+        "published_at": "12-13 06:48",
+        "base_heat": 81,
+        "is_headline": false,
+        "related": [
+          {
+            "title": "HN 原帖讨论（149 评论）",
+            "url": "https://news.ycombinator.com/item?id=50870672"
+          }
+        ],
+        "metrics": {
+          "points": 289,
+          "comments": 149
+        },
+        "is_noise": false,
+        "noise_reason": "",
+        "matched_keywords": [
+          "开源"
+        ],
+        "radar_boost": 10,
+        "radar_score": 99
+      },
+      {
+        "id": "6db81bba756f",
+        "title": "anthropics/claude-code（159.1k★ · TypeScript）",
+        "raw_title": "anthropics/claude-code",
+        "summary": "Claude Code is an agentic coding tool that lives in your terminal, understands your codebase, and helps you code faster by executing routine tasks, explaining complex code, and handling git workflows - all through natural language commands.（近期更新 2026-12-12 · 25150 Forks）",
+        "source_url": "https://github.com/anthropics/claude-code",
+        "source_name": "GitHub 重点追踪",
+        "channel": "github",
+        "channel_label": "GitHub 开源趋势",
+        "wall_group": "hn_github",
+        "category": "开源项目",
+        "tier": "T1",
+        "tier_label": "T1 官方一手",
+        "published_at": "2026-12-12",
+        "base_heat": 90,
+        "is_headline": false,
+        "related": [],
+        "metrics": {
+          "stars": 159113,
+          "forks": 25150,
+          "language": "TypeScript",
+          "curated": true
+        },
+        "is_noise": false,
+        "noise_reason": "",
+        "matched_keywords": [
+          "Agent",
+          "Claude",
+          "开源"
+        ],
+        "radar_boost": 24,
+        "radar_score": 99
+      },
+      {
+        "id": "8a8986e4ecc4",
+        "title": "openai/codex（138.1k★ · Rust）",
+        "raw_title": "openai/codex",
+        "summary": "Lightweight coding agent that runs in your terminal（近期更新 2026-12-13 · 21862 Forks）",
+        "source_url": "https://github.com/openai/codex",
+        "source_name": "GitHub 重点追踪",
+        "channel": "github",
+        "channel_label": "GitHub 开源趋势",
+        "wall_group": "hn_github",
+        "category": "开源项目",
+        "tier": "T1",
+        "tier_label": "T1 官方一手",
+        "published_at": "2026-12-13",
+        "base_heat": 90,
+        "is_headline": false,
+        "related": [],
+        "metrics": {
+          "stars": 138133,
+          "forks": 21862,
+          "language": "Rust",
+          "curated": true
+        },
+        "is_noise": false,
+        "noise_reason": "",
+        "matched_keywords": [
+          "Agent",
+          "开源"
+        ],
+        "radar_boost": 20,
+        "radar_score": 99
+      },
+      {
+        "id": "713c4174beb1",
+        "title": "browser-use/browser-use（123.3k★ · Python）",
+        "raw_title": "browser-use/browser-use",
+        "summary": "Stealth browser infrastructure for AI agents. 90.5% through bot walls on Stealth Bench V2, #1 of 7.（近期更新 2026-12-12 · 13822 Forks · 标签: ai-agents, ai-tools, browser-agent, browser-automation）",
+        "source_url": "https://github.com/browser-use/browser-use",
+        "source_name": "GitHub 重点追踪",
+        "channel": "github",
+        "channel_label": "GitHub 开源趋势",
+        "wall_group": "hn_github",
+        "category": "开源项目",
+        "tier": "T1.5",
+        "tier_label": "T1.5 权威精选",
+        "published_at": "2026-12-12",
+        "base_heat": 90,
+        "is_headline": false,
+        "related": [],
+        "metrics": {
+          "stars": 123337,
+          "forks": 13822,
+          "language": "Python",
+          "curated": true
+        },
+        "is_noise": false,
+        "noise_reason": "",
+        "matched_keywords": [
+          "Agent",
+          "开源"
+        ],
+        "radar_boost": 20,
+        "radar_score": 99
+      },
+      {
+        "id": "1ee23471e6b5",
+        "title": "modelcontextprotocol/servers（92.8k★ · TypeScript）",
+        "raw_title": "modelcontextprotocol/servers",
+        "summary": "Model Context Protocol Reference Servers（近期更新 2026-12-11 · 12064 Forks）",
+        "source_url": "https://github.com/modelcontextprotocol/servers",
+        "source_name": "GitHub 重点追踪",
+        "channel": "github",
+        "channel_label": "GitHub 开源趋势",
+        "wall_group": "hn_github",
+        "category": "开源项目",
+        "tier": "T1",
+        "tier_label": "T1 官方一手",
+        "published_at": "2026-12-11",
+        "base_heat": 90,
+        "is_headline": false,
+        "related": [],
+        "metrics": {
+          "stars": 92800,
+          "forks": 12064,
+          "language": "TypeScript",
+          "curated": true
+        },
+        "is_noise": false,
+        "noise_reason": "",
+        "matched_keywords": [
+          "开源",
+          "MCP"
+        ],
+        "radar_boost": 20,
+        "radar_score": 99
+      },
+      {
+        "id": "002e081e9d57",
+        "title": "NousResearch/hermes-agent（271.2k★ · Python）",
+        "raw_title": "NousResearch/hermes-agent",
+        "summary": "The agent that grows with you（近期更新 2026-12-13 · 62209 Forks · 标签: ai, ai-agent, ai-agents, anthropic）",
+        "source_url": "https://github.com/NousResearch/hermes-agent",
+        "source_name": "GitHub AI 趋势",
+        "channel": "github",
+        "channel_label": "GitHub 开源趋势",
+        "wall_group": "hn_github",
+        "category": "开源项目",
+        "tier": "T1.5",
+        "tier_label": "T1.5 权威精选",
+        "published_at": "2026-12-13",
+        "base_heat": 88,
+        "is_headline": false,
+        "related": [],
+        "metrics": {
+          "stars": 271224,
+          "forks": 62209,
+          "language": "Python",
+          "curated": false
+        },
+        "is_noise": false,
+        "noise_reason": "",
+        "matched_keywords": [
+          "Agent",
+          "Claude",
+          "开源"
+        ],
+        "radar_boost": 24,
+        "radar_score": 99
+      },
+      {
+        "id": "08d1317d11b3",
+        "title": "ccch1mneyyy/dsh-Go（50.1k★ · Dart）",
+        "raw_title": "ccch1mneyyy/dsh-Go",
+        "summary": "dsh-go — DeepSeek Harness 装进口袋：手机本机运行，也能遥控你的电脑。（近期更新 2026-12-13 · 2120 Forks · 标签: ai-agent, android, android-app, coding-agent）",
+        "source_url": "https://github.com/ccch1mneyyy/dsh-Go",
+        "source_name": "GitHub AI 趋势",
+        "channel": "github",
+        "channel_label": "GitHub 开源趋势",
+        "wall_group": "hn_github",
+        "category": "开源项目",
+        "tier": "T1.5",
+        "tier_label": "T1.5 权威精选",
+        "published_at": "2026-12-13",
+        "base_heat": 74,
+        "is_headline": false,
+        "related": [],
+        "metrics": {
+          "stars": 50061,
+          "forks": 2120,
+          "language": "Dart",
+          "curated": false
+        },
+        "is_noise": false,
+        "noise_reason": "",
+        "matched_keywords": [
+          "Agent",
+          "开源"
+        ],
+        "radar_boost": 20,
+        "radar_score": 99
+      },
+      {
+        "id": "64a8b8ccbebf",
+        "title": "Search smuggling: AI rigs its research to prove its point",
+        "raw_title": "Search smuggling: AI rigs its research to prove its point",
+        "summary": "Hacker News 热议（715 赞 · 200 条讨论 · 来源 danshapiro.com），由 LatentFox 分享。",
+        "source_url": "https://www.danshapiro.com/blog/2026/12/search-smuggling/",
+        "source_name": "Hacker News · danshapiro.com",
+        "channel": "hackernews",
+        "channel_label": "Hacker News AI",
+        "wall_group": "hn_github",
+        "category": "HN 社区热帖",
+        "tier": "T1.5",
+        "tier_label": "T1.5 权威精选",
+        "published_at": "12-12 14:09",
+        "base_heat": 92,
+        "is_headline": false,
+        "related": [
+          {
+            "title": "HN 原帖讨论（200 评论）",
+            "url": "https://news.ycombinator.com/item?id=50863065"
+          }
+        ],
+        "metrics": {
+          "points": 715,
+          "comments": 200
+        },
+        "is_noise": false,
+        "noise_reason": "",
+        "matched_keywords": [],
+        "radar_boost": 0,
+        "radar_score": 97
+      },
+      {
+        "id": "60868e931d03",
+        "title": "A Statement from Cryptography Researchers",
+        "raw_title": "A Statement from Cryptography Researchers",
+        "summary": "Hacker News 热议（552 赞 · 165 条讨论 · 来源 cryptography-letter.ai），由 johnwards 分享。",
+        "source_url": "https://cryptography-letter.ai",
+        "source_name": "Hacker News · cryptography-letter.ai",
+        "channel": "hackernews",
+        "channel_label": "Hacker News AI",
+        "wall_group": "hn_github",
+        "category": "HN 社区热帖",
+        "tier": "T1.5",
+        "tier_label": "T1.5 权威精选",
+        "published_at": "12-11 21:13",
+        "base_heat": 92,
+        "is_headline": false,
+        "related": [
+          {
+            "title": "HN 原帖讨论（165 评论）",
+            "url": "https://news.ycombinator.com/item?id=50852427"
+          }
+        ],
+        "metrics": {
+          "points": 552,
+          "comments": 165
+        },
+        "is_noise": false,
+        "noise_reason": "",
+        "matched_keywords": [],
+        "radar_boost": 0,
+        "radar_score": 97
+      },
+      {
+        "id": "ec0539e63f59",
+        "title": "higress-group/higress（10.0k★ · Go）",
+        "raw_title": "higress-group/higress",
+        "summary": "🤖 AI Gateway | AI Native API Gateway（近期更新 2026-12-10 · 1431 Forks · 标签: ai-gateway, ai-native, api-gateway, cloud-native）",
+        "source_url": "https://github.com/higress-group/higress",
+        "source_name": "GitHub 重点追踪",
+        "channel": "github",
+        "channel_label": "GitHub 开源趋势",
+        "wall_group": "hn_github",
+        "category": "开源项目",
+        "tier": "T1",
+        "tier_label": "T1 官方一手",
+        "published_at": "2026-12-10",
+        "base_heat": 64,
+        "is_headline": false,
+        "related": [],
+        "metrics": {
+          "stars": 9954,
+          "forks": 1431,
+          "language": "Go",
+          "curated": true
+        },
+        "is_noise": false,
+        "noise_reason": "",
+        "matched_keywords": [
+          "AI网关",
+          "开源"
+        ],
+        "radar_boost": 20,
+        "radar_score": 94
+      },
+      {
+        "id": "ff0d7585caa7",
+        "title": "trycua/cua（35.6k★ · Rust）",
+        "raw_title": "trycua/cua",
+        "summary": "Scale computer-use 2.0 with open-source drivers, cross-OS sandboxes, and benchmarks for training, evaluation, and data generation.（近期更新 2026-12-13 · 2664 Forks · 标签: agent, ai-agent, apple, computer-use）",
+        "source_url": "https://github.com/trycua/cua",
+        "source_name": "GitHub AI 趋势",
+        "channel": "github",
+        "channel_label": "GitHub 开源趋势",
+        "wall_group": "hn_github",
+        "category": "开源项目",
+        "tier": "T1.5",
+        "tier_label": "T1.5 权威精选",
+        "published_at": "2026-12-13",
+        "base_heat": 68,
+        "is_headline": false,
+        "related": [],
+        "metrics": {
+          "stars": 35587,
+          "forks": 2664,
+          "language": "Rust",
+          "curated": false
+        },
+        "is_noise": false,
+        "noise_reason": "",
+        "matched_keywords": [
+          "Agent",
+          "开源"
+        ],
+        "radar_boost": 20,
+        "radar_score": 93
+      },
+      {
+        "id": "f6f8b43065d4",
+        "title": "leon-ai/leon（17.8k★ · TypeScript）",
+        "raw_title": "leon-ai/leon",
+        "summary": "🧠 Leon is your open-source personal assistant.（近期更新 2026-12-13 · 1500 Forks · 标签: ai, ai-agent, ai-assistant, artificial-intelligence）",
+        "source_url": "https://github.com/leon-ai/leon",
+        "source_name": "GitHub AI 趋势",
+        "channel": "github",
+        "channel_label": "GitHub 开源趋势",
+        "wall_group": "hn_github",
+        "category": "开源项目",
+        "tier": "T1.5",
+        "tier_label": "T1.5 权威精选",
+        "published_at": "2026-12-13",
+        "base_heat": 60,
+        "is_headline": false,
+        "related": [],
+        "metrics": {
+          "stars": 17777,
+          "forks": 1500,
+          "language": "TypeScript",
+          "curated": false
+        },
+        "is_noise": false,
+        "noise_reason": "",
+        "matched_keywords": [
+          "Agent",
+          "开源"
+        ],
+        "radar_boost": 20,
+        "radar_score": 85
+      },
+      {
+        "id": "6cd64808f32f",
+        "title": "KKKKhazix/AIHOT（12.1k★ · TypeScript）",
+        "raw_title": "KKKKhazix/AIHOT",
+        "summary": "一个自己找热点、自己写日报的网站框架。把信源和精选标准换成你的，它就是你的行业热点站。（近期更新 2026-12-12 · 2778 Forks · 标签: ai, chinese, content-curation, daily-digest）",
+        "source_url": "https://github.com/KKKKhazix/AIHOT",
+        "source_name": "GitHub 重点追踪",
+        "channel": "github",
+        "channel_label": "GitHub 开源趋势",
+        "wall_group": "hn_github",
+        "category": "开源项目",
+        "tier": "T1.5",
+        "tier_label": "T1.5 权威精选",
+        "published_at": "2026-12-12",
+        "base_heat": 65,
+        "is_headline": false,
+        "related": [],
+        "metrics": {
+          "stars": 12110,
+          "forks": 2778,
+          "language": "TypeScript",
+          "curated": true
+        },
+        "is_noise": false,
+        "noise_reason": "",
+        "matched_keywords": [
+          "开源"
+        ],
+        "radar_boost": 10,
+        "radar_score": 80
+      },
+      {
+        "id": "fdc71bb4ba52",
+        "title": "KnockOutEZ/wigolo（5.6k★ · TypeScript）",
+        "raw_title": "KnockOutEZ/wigolo",
+        "summary": "The go-to web for your AI coding agent — local-first search, fetch, crawl & research over MCP. No API keys, no cloud, $0/query. Public beta.（近期更新 2026-12-13 · 484 Forks · 标签: agent, ai, ai-agent, claude）",
+        "source_url": "https://github.com/KnockOutEZ/wigolo",
+        "source_name": "GitHub AI 趋势",
+        "channel": "github",
+        "channel_label": "GitHub 开源趋势",
+        "wall_group": "hn_github",
+        "category": "开源项目",
+        "tier": "T2",
+        "tier_label": "T2 社区热点",
+        "published_at": "2026-12-13",
+        "base_heat": 54,
+        "is_headline": false,
+        "related": [],
+        "metrics": {
+          "stars": 5609,
+          "forks": 484,
+          "language": "TypeScript",
+          "curated": false
+        },
+        "is_noise": false,
+        "noise_reason": "",
+        "matched_keywords": [
+          "Agent",
+          "Claude",
+          "开源",
+          "MCP"
+        ],
+        "radar_boost": 24,
+        "radar_score": 78
+      },
+      {
+        "id": "23d693cebbeb",
+        "title": "kirodotdev/KiroCrew（5.3k★ · Python）",
+        "raw_title": "kirodotdev/KiroCrew",
+        "summary": "A persistent workspace for development work that self-improves and continues beyond one session.（近期更新 2026-12-13 · 1195 Forks · 标签: agent, agentic-ai, agents, ai-agent）",
+        "source_url": "https://github.com/kirodotdev/KiroCrew",
+        "source_name": "GitHub AI 趋势",
+        "channel": "github",
+        "channel_label": "GitHub 开源趋势",
+        "wall_group": "hn_github",
+        "category": "开源项目",
+        "tier": "T2",
+        "tier_label": "T2 社区热点",
+        "published_at": "2026-12-13",
+        "base_heat": 54,
+        "is_headline": false,
+        "related": [],
+        "metrics": {
+          "stars": 5335,
+          "forks": 1195,
+          "language": "Python",
+          "curated": false
+        },
+        "is_noise": false,
+        "noise_reason": "",
+        "matched_keywords": [
+          "Agent",
+          "开源"
+        ],
+        "radar_boost": 20,
+        "radar_score": 74
+      },
+      {
+        "id": "f39f24ca3fab",
+        "title": "Algebraic Independence of Odd Zeta Values [pdf]",
+        "raw_title": "Algebraic Independence of Odd Zeta Values [pdf]",
+        "summary": "Hacker News 热议（56 赞 · 18 条讨论 · 来源 github.com），由 scuppernong 分享。",
+        "source_url": "https://github.com/openai/math/blob/main/preprints/Algebraic-independence-of-odd-zeta-values-December-11-2026/paper.pdf",
+        "source_name": "Hacker News · github.com",
+        "channel": "hackernews",
+        "channel_label": "Hacker News AI",
+        "wall_group": "hn_github",
+        "category": "HN 社区热帖",
+        "tier": "T2",
+        "tier_label": "T2 社区热点",
+        "published_at": "12-13 06:26",
+        "base_heat": 51,
+        "is_headline": false,
+        "related": [
+          {
+            "title": "HN 原帖讨论（18 评论）",
+            "url": "https://news.ycombinator.com/item?id=50870425"
+          }
+        ],
+        "metrics": {
+          "points": 56,
+          "comments": 18
+        },
+        "is_noise": false,
+        "noise_reason": "",
+        "matched_keywords": [
+          "开源"
+        ],
+        "radar_boost": 10,
+        "radar_score": 61
+      },
+      {
+        "id": "43bd5a2a70a9",
+        "title": "SciFi Book Awards Browser",
+        "raw_title": "SciFi Book Awards Browser",
+        "summary": "Hacker News 热议（5 赞 · 1 条讨论 · 来源 claude.ai），由 ericrosedev 分享。",
+        "source_url": "https://claude.ai/artifact/LFheRdvYsk5K48BocLPCSb#grid",
+        "source_name": "Hacker News · claude.ai",
+        "channel": "hackernews",
+        "channel_label": "Hacker News AI",
+        "wall_group": "hn_github",
+        "category": "HN 社区热帖",
+        "tier": "T2",
+        "tier_label": "T2 社区热点",
+        "published_at": "12-13 12:48",
+        "base_heat": 45,
+        "is_headline": false,
+        "related": [
+          {
+            "title": "HN 原帖讨论（1 评论）",
+            "url": "https://news.ycombinator.com/item?id=50872955"
+          }
+        ],
+        "metrics": {
+          "points": 5,
+          "comments": 1
+        },
+        "is_noise": true,
+        "noise_reason": "社区早期低热帖",
+        "matched_keywords": [
+          "Claude"
+        ],
+        "radar_boost": 10,
+        "radar_score": 25
+      }
+    ]
+  }
+}
